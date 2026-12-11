@@ -11,7 +11,7 @@ education:
     period: "2015 – 2017"
     details:
       - "La Trobe Excellence Scholarship (20% tuition fee waiver)"
-      - "Aggregate score 78.37% (equivalent to Division A – Second Class Honours)"
+      - "Average mark 78.4% across 16 graded coursework subjects (9 A, 6 B, 1 C)"
   - degree: "Bachelor of Business Administration"
     institution: "Boston International College (Pokhara University)"
     place: "Bharatpur, Nepal"
@@ -33,6 +33,11 @@ experience:
     period: "Nov 2019 – Nov 2024"
     details:
       - "Led the college's business incubation program: planning, training, seed-fund disbursement and program documentation (BIC Startups Quarterly)."
+  - role: "Focal Person, Industry Connect Program"
+    organisation: "Boston International College"
+    place: "Bharatpur, Nepal"
+    period: "Nov 2019 – present"
+    details:
       - "Focal person for the Industry Connect program, linking students with industry and government."
 
 grants:

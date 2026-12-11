@@ -1,0 +1,9 @@
+---
+// A photo with a small caption underneath. Used for event photos.
+interface Props { src: string; alt: string; width: number; height: number; caption?: string; class?: string }
+const { src, alt, width, height, caption, class: cls } = Astro.props;
+---
+<figure class:list={['photo', cls]}>
+  <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

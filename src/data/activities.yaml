@@ -37,9 +37,6 @@ talks:
     title: "Industry–Academia Cooperation for Institutionalization of Startup Initiatives"
     event: "Innovative Entrepreneurs Development Conference 2022/23, Federation of Nepal Cottage and Small Industries (FNCSI), Hetauda"
     link: "https://www.facebook.com/BostonInternationalCollege/posts/pfbid0c1MsXgpWjjUMujfDS6okB6KSL8wQ8xxS6zUf8JJqXjeq2mn3pHtR8BLmCskJQKPpl"
-  - date: "2022-11-25"
-    title: "Working paper presentation"
-    event: "2nd BIC National Research Conference 2022, Boston International College"
 
 training:
   - date: "2026-06-05"
@@ -88,7 +85,8 @@ training:
     organiser: "Skill Lab, Lalitpur"
 
 courses:
-  - "Entrepreneurship and Innovation"
+  - "Entrepreneurship and Innovation (BBA, MBA)"
+  - "Fundamentals of Entrepreneurship (BHM)"
   - "Operations Management"
   - "Business and Society"
   - "Business Environment in Nepal"

@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import Project from '../components/Project.astro';
+import Photo from '../components/Photo.astro';
 import { render } from 'astro:content';
 import profile from '../data/profile.yaml';
 import { getPage, getProjects } from '../lib/content';
@@ -22,8 +23,10 @@ const initiatives = await getProjects('entrepreneurship');
       <div class="prose"><Content /></div>
     </Section>
 
-    <Section tint title="In numbers" id="numbers" note="BIC Startups and Industry Connect, 2019–2024.">
+    <Section tint title="In numbers" id="numbers" note="Entrepreneurship and ecosystem work, 2019–present. Cohort figures: BIC Startups, 2019–2024.">
       <ul class="figures">
+        <li><strong>1,200+</strong><span>students taught since 2019</span></li>
+        <li><strong>~600</strong><span>workshop participants</span></li>
         <li><strong>5</strong><span>incubation cohorts</span></li>
         <li><strong>130+</strong><span>students in 30+ teams generated ideas, built prototypes and pitched</span></li>
         <li><strong>10+</strong><span>teams selected for further incubation</span></li>
@@ -38,6 +41,9 @@ const initiatives = await getProjects('entrepreneurship');
     </Section>
 
     <Section title="Ecosystem and policy engagement" id="engagement">
+      <Photo class="section-photo" src="/images/innovation-pavilion-hetauda-2024.jpg" width={1400} height={1050}
+        alt="Prem Gaire with a group of colleagues in front of the Innovation Pavilion banner at a conference"
+        caption="International Conference on Capacity Development, Hetauda, February 2024" />
       <ul class="dated">
         <li><span class="when">May 2025</span><span class="what">“Business Roadmap: KPIs, Milestones and Timeline”<span class="where">Business Incubation Bootcamp, Agriculture and Forestry University, Rampur</span></span></li>
         <li><span class="when">Mar 2024</span><span class="what">“Startup Culture, Liberalism & Trends in Bagmati Province”<span class="where">Liberty Workshop, Language of Liberty Institute, Chitwan</span></span></li>

@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import Photo from './Photo.astro';
 interface Props { project: CollectionEntry<'projects'> }
 const { project } = Astro.props;
 const p = project.data;
@@ -10,4 +11,5 @@ const meta = [p.period, p.role, p.funder].filter(Boolean).join(' · ');
   <p class="entry-meta">{meta}</p>
   <p class="entry-desc">{p.summary}</p>
   {p.collaborators.length > 0 && <p class="entry-meta" style="margin-top:.35rem">With {p.collaborators.join(', ')}</p>}
+  {p.photo && <Photo {...p.photo} class="entry-photo" />}
 </li>

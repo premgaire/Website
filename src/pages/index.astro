@@ -5,6 +5,7 @@ import Publication from '../components/Publication.astro';
 import Project from '../components/Project.astro';
 import ArticleItem from '../components/ArticleItem.astro';
 import ProfileLinks from '../components/ProfileLinks.astro';
+import BookingButton from '../components/BookingButton.astro';
 import profile from '../data/profile.yaml';
 import services from '../data/services.yaml';
 import { getArticles, getProjects, getPublications } from '../lib/content';
@@ -29,9 +30,38 @@ const paragraphs = profile.intro.trim().split(/\n\s*\n/);
       </figure>
     </div>
 
+    <Section title="How I can help" id="services" note="Mentoring, consulting and training for founders, businesses and institutions.">
+      <ul class="service-list">
+        {services.services.map((s: any) => (
+          <li><a href={`/services/#${s.id}`}>{s.title}</a><p>{s.short}</p></li>
+        ))}
+      </ul>
+      <a class="more-link" href="/services/">All services, formats and fees</a>
+    </Section>
+
+    <Section tint title="Track record" id="track-record" note="Teaching, training and startup support since 2019.">
+      <ul class="figures">
+        <li><strong>1,200+</strong><span>students taught since 2019</span></li>
+        <li><strong>~600</strong><span>workshop participants</span></li>
+        <li><strong>30+</strong><span>startup teams supported (BIC Startups, 2019–2024)</span></li>
+        <li><strong>7+</strong><span>institutional collaboration agreements</span></li>
+      </ul>
+    </Section>
+
     <Section title="Profile" id="profile">
       <div class="profile-text">{paragraphs.map((p: string) => <p>{p}</p>)}</div>
       <a class="more-link" href="/about/">Full biography and CV</a>
+      {profile.cv && <a class="more-link" href={profile.cv}>Download CV (PDF)</a>}
+    </Section>
+
+    <Section tint title="Entrepreneurship in practice" id="practice" note="Business incubation and industry–academia collaboration at Boston International College, 2019–present. Cohort figures: BIC Startups, 2019–2024.">
+      <ul class="figures">
+        <li><strong>5</strong><span>incubation cohorts led at BIC Startups</span></li>
+        <li><strong>130+</strong><span>students in 30+ teams developed and pitched startup ideas</span></li>
+        <li><strong>USD 40,000</strong><span>secured from UGC Nepal's Entrepreneurship Support Program</span></li>
+        <li><strong>7+</strong><span>institutional collaboration agreements</span></li>
+      </ul>
+      <a class="more-link" href="/entrepreneurship/">Entrepreneurship and innovation work</a>
     </Section>
 
     <Section title="Research interests" id="interests">
@@ -48,25 +78,6 @@ const paragraphs = profile.intro.trim().split(/\n\s*\n/);
       <ul class="entries">{current.map((p) => <Project project={p} />)}</ul>
     </Section>
 
-    <Section tint title="Entrepreneurship in practice" id="practice" note="Business incubation and industry–academia collaboration at Boston International College, 2019–2024.">
-      <ul class="figures">
-        <li><strong>5</strong><span>incubation cohorts led at BIC Startups</span></li>
-        <li><strong>130+</strong><span>students in 30+ teams developed and pitched startup ideas</span></li>
-        <li><strong>USD 40,000</strong><span>secured from UGC Nepal's Entrepreneurship Support Program</span></li>
-        <li><strong>7+</strong><span>institutional collaboration agreements</span></li>
-      </ul>
-      <a class="more-link" href="/entrepreneurship/">Entrepreneurship and innovation work</a>
-    </Section>
-
-    <Section title="How I can help" id="services" note="Mentoring, consulting and training for founders, businesses and institutions.">
-      <ul class="service-list">
-        {services.services.map((s: any) => (
-          <li><a href={`/services/#${s.id}`}>{s.title}</a><p>{s.short}</p></li>
-        ))}
-      </ul>
-      <a class="more-link" href="/services/">All services, formats and fees</a>
-    </Section>
-
     {articles.length > 0 && (
       <Section title="Insights" id="insights" note="Op-eds and commentary on entrepreneurship and innovation in Nepal.">
         <ul class="entries">{articles.map((a) => <ArticleItem article={a} />)}</ul>
@@ -76,7 +87,10 @@ const paragraphs = profile.intro.trim().split(/\n\s*\n/);
 
     <Section title="Contact" id="contact">
       <p>I welcome conversations about startup mentoring, business consulting, workshops, teaching and research collaboration. Write to me at <a href={`mailto:${profile.email}`}>{profile.email}</a>.</p>
-      <a class="btn" href="/services/">See how I can help</a>
+      <div class="btn-row">
+        <BookingButton />
+        <a class="btn ghost" href="/services/">See how I can help</a>
+      </div>
     </Section>
   </div>
 </BaseLayout>

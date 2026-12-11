@@ -7,6 +7,8 @@ You never need to touch the code to keep this website up to date. All content li
 
 When you save a change to the `main` branch on GitHub, the website rebuilds and goes live automatically, usually within **2–3 minutes**.
 
+**Facts first:** `SITE-FACTS.md` (in the repository root) is the single source of truth for figures, dates and decisions. Change a fact there first, then on the site.
+
 ---
 
 ## How to edit a file on GitHub (no software needed)
@@ -94,10 +96,13 @@ Copy `_TEMPLATE.md` into a new file (for example `regional-innovation-study.md`)
 
 When a project finishes, change `status: ongoing` to `status: completed` and update `period`.
 
+To show a photo under a project, upload it to `public/images/` and add a `photo:` block (see `bic-startups.md` for an example) with `src`, `alt` (a description for screen-reader users), `width`, `height` (the image's size in pixels) and an optional `caption`.
+
 ## 5. Replace your photograph and images
 
 - **Profile photo:** upload a new file named exactly **`profile.jpg`** to `public/images/` (GitHub will ask to replace the old one). Use a square image of about 900 × 900 pixels, under 300 KB. To compress it, use a free tool such as squoosh.app.
 - **Social-sharing preview** (shown when the site is shared on LinkedIn, Facebook, WhatsApp and X): replace `public/images/og-image.jpg` with a 1200 × 630 pixel image.
+- **Event photos:** keep each under 300 KB. Project photos are set in the project's Markdown file (§4); a service photo is the optional `photo:` block in `src/data/services.yaml` (§9). The photos at the top of the Services page and in the Entrepreneurship page's "Ecosystem and policy engagement" section are set in `src/pages/services.astro` and `src/pages/entrepreneurship.astro`. Credit organisers' photos in the caption. `prem-demo-day.jpg` is a spare profile photo, not placed on the site.
 - **Other images in articles:** upload them to `public/images/` and insert them in an article with `![Description of the image](/images/file-name.jpg)`. Always write a short description for screen-reader users.
 
 ## 6. Add your CV
@@ -108,11 +113,13 @@ Upload the PDF to `public/documents/` (for example `Prem-Gaire-CV.pdf`), then in
 cv: "/documents/Prem-Gaire-CV.pdf"
 ```
 
-A "CV (PDF)" link then appears on the home and About pages. Leave the phone number and referees' details out of the public version.
+A "Download CV (PDF)" link then appears on the home and About pages. Leave the phone number and referees' details out of the public version. The current PDF is exported from the Google Doc "Prem Gaire - CV (Public)": edit that Doc, export it as PDF, and upload it with the same file name to replace the old one.
 
 ## 7. Update contact and social links
 
 In `src/data/profile.yaml`, change `email:` or the lines under `links:`. To remove a profile, delete its line. The menu itself is in `src/data/navigation.yaml`.
+
+**Booking link:** `booking:` in `src/data/profile.yaml` holds the Google Calendar appointment page for the free 30-minute intro call. While it is set, a "Book a free 30-minute intro call" button appears on the Contact page, the Services page and the home Contact section, and the Privacy page explains what Google Calendar collects. Set `booking: ""` to remove all of them. Never put a phone number on the site.
 
 ## 8. Deploy changes
 
@@ -128,7 +135,7 @@ Every "enquire" button opens the visitor's email app with a subject such as "Sta
 
 ## 10. Traffic analytics (Google Tag Manager)
 
-The container ID is set in `src/data/profile.yaml` as `gtmId: "GTM-P59FWP2H"`. Tracking runs only on the live site, never on local previews. To switch it off, set `gtmId: ""`. What is measured, such as Google Analytics page views, is configured inside Google Tag Manager itself, not in this website. The privacy notice is at `src/pages/privacy.astro`; update it if you add other tracking.
+The container ID is set in `src/data/profile.yaml` as `gtmId: "GTM-P59FWP2H"`. Tracking runs only on the live site, never on local previews. To switch it off, set `gtmId: ""`. What is measured, such as Google Analytics page views, is configured inside Google Tag Manager itself, not in this website. The privacy notice is at `src/pages/privacy.astro`; update it if you add other tracking, and change its "Last updated" date whenever the notice changes.
 
 ## If something breaks
 

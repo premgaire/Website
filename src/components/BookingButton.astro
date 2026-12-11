@@ -1,0 +1,9 @@
+---
+// "Book a free 30-minute intro call" button. Shows only when profile.booking is set.
+import profile from '../data/profile.yaml';
+interface Props { ghost?: boolean }
+const { ghost = false } = Astro.props;
+---
+{profile.booking && (
+  <a class:list={['btn', { ghost }]} href={profile.booking} target="_blank" rel="noopener">Book a free 30-minute intro call</a>
+)}

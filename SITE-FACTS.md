@@ -1,0 +1,93 @@
+# SITE-FACTS: premgaire.com.np
+
+The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
+
+Last updated: 11 December 2026 (confirmed by Prem in chat)
+
+## Positioning
+
+- Services-first site (decided Nov 2026, reconfirmed 11 Dec 2026). This replaces the "academic and ecosystem practitioner" positioning noted in CONTENT-REVIEW.md item 6.
+- Tagline: "Entrepreneurship Educator · Trainer · Startup Mentor"
+- Research and publications stay on the site as evidence, behind the services.
+
+## Confirmed numbers (use exactly these)
+
+| Figure | Wording on site | Scope |
+|---|---|---|
+| 1,200+ | students taught | since 2019 |
+| ~600 | workshop participants | approximate, all workshops |
+| 30+ | startup teams supported | BIC Startups, 2019–2024 |
+| 130+ | students in those 30+ teams | BIC Startups, 2019–2024 |
+| 5 | incubation cohorts | BIC Startups, 2019–2024 |
+| 10+ | teams selected for further incubation | BIC Startups, 2019–2024 |
+| 5 | teams selected for UGC Nepal funding | BIC Startups, 2019–2024 |
+| USD 40,000 | UGC Nepal Entrepreneurship Support Program (15,000 infrastructure and curriculum; 25,000 startup financing) | 2023/24 |
+| NPR 300,000 | UGC Nepal Faculty Research Grant (co-investigator) | 2025 |
+| 7+ | institutional collaboration agreements | Industry Connect, ongoing |
+
+## Roles and dates
+
+- Lecturer, Boston International College: Nov 2019 – present
+- Assistant Director, BIC Startups: Nov 2019 – Nov 2024 (the incubation cohorts and their numbers belong to this period)
+- Focal person, Industry Connect program: 2019 – present (ongoing, including collaboration agreements)
+- Entrepreneurship and ecosystem work overall: 2019 – present
+
+## Contact and booking
+
+- Email: namaste@premgaire.com.np
+- Reply time: within 24 hours
+- Phone: not published. Prem's personal number must never appear on the site. If a number is ever added, only the office number, and only with Prem's approval.
+- Booking: free 30-minute intro call on Google Meet, booked through Prem's personal Google Calendar (premgaire.2007@gmail.com; the page shows only "Prem Gaire"). Weekdays Mon–Fri, 16:00–18:00 Nepal time. Link: https://calendar.google.com/calendar/appointments/schedules/AcZssZ0hvY5laaGGDCFxpCiXZ5PCZAVKZrecy9daz5kYgS1cxyQucnqoONQH_Nt3cnHX0G1b9QLY6dh1 (set in `src/data/profile.yaml` → `booking`).
+- CV download: `public/documents/Prem-Gaire-CV.pdf`, exported from the Google Doc "Prem Gaire - CV (Public)" in Drive (05_Professional). When the CV changes, edit that Doc, then re-export the PDF.
+
+## Delivery
+
+- In person preferred (Chitwan and across Nepal).
+- Online sessions available on request, paid only.
+
+## Teaching
+
+Courses (a loose list of subjects taught, not an official transcript):
+- Entrepreneurship and Innovation (BBA, MBA)
+- Fundamentals of Entrepreneurship (BHM)
+- Operations Management
+- Business and Society
+- Business Environment in Nepal
+- International Business
+- Society and Politics
+
+Do not state a course count on the site.
+
+## Research status (public)
+
+- Published: MVP startup simulation (Lumbini Journal of Business and Economics, 2026); business incubators review (BIC Journal of Management, 2025).
+- Under review (no journal name until accepted): "Exploring the Business Environment of Chitwan Amid Global Shocks: Lived Experiences of Industrialists"
+- In preparation: "Mapping Startup Opportunities and Challenges in Chitwan: An Industry–Academia–Government Perspective"
+- Ongoing funded project: ICT integration in business-school classrooms in Chitwan (co-investigator).
+
+## Keep off the site until Prem says otherwise
+
+- ESP and Startup Enterprise Loan status review, Everest/mountain tourism manuscript, homestay paper, BHM textbook draft
+- The November 2026 startup-loan op-ed and the ten-article op-ed collection (not yet published in print)
+- The 25 Nov 2022 working-paper presentation (no title, not published): removed from the site
+- Referees, personal phone, personal email, home ward address, government ID details
+- Testimonials until real, permitted quotes exist
+- Photos in which children can be identified, unless the organiser has given written permission
+- Prem's personal Gmail address (it exists behind the booking page; never print it on the site)
+
+## Education (verified against the La Trobe academic record, 11 Dec 2026)
+
+- Master of Management (Entrepreneurship and Innovation), La Trobe University, Nov 2015 – Jul 2017 (completed 8 Jul 2017; degree conferred 16 May 2019). 16 graded coursework subjects: 9 A, 6 B, 1 C; average mark 78.4% (78.375). 240 credit points; AQF Level 9.
+- Do NOT write "Second Class Honours" or "Division A". The transcript's honours classes apply only to an Honours Year; this is a coursework master's with letter grades (A = 80–100%, B = 70–79%).
+- BBA, Boston International College (Pokhara University), 2010 – 2014: GPA 3.61/4.0
+
+## Privacy
+
+- Site uses Google Tag Manager and Google Analytics. No advertising on this site (AdSense goes on a separate content site, not here).
+- Privacy page shows a "Last updated" date; update it whenever the notice changes.
+
+## Change log
+
+- 2026-12-11 (Claude Code): Site updated to match this file. Services-first tagline, description, lead and menu order; home page reordered with a new "Track record" section (1,200+, ~600, 30+, 7+); 1,200+ and ~600 added to Services and Entrepreneurship; Industry Connect 2019–present (project, new CV entry, About, short bio, home intro, figure notes); delivery mode and 24-hour reply in services pricing and on Contact; booking button (Contact, Services, home) and booking paragraph on Privacy; Chitwan paper retitled and "Under review"; 2022 working-paper talk removed; courses list replaced and course counts removed; About h1 now shows the name; Privacy "Last updated", Photos line and "no user accounts or advertising"; CV PDF and five photos placed (demo-day photo kept as a spare); La Trobe line replaced, no "Honours". CONTENT-REVIEW items 4, 6, 7, 9, S1–S3 ticked. Still open: CONTENT-REVIEW items 1, 2, 3, 5, 8, 10, 11, 12, S4, S5; GA4 tag inside GTM; Email Routing for namaste@.
+- 2026-12-11 (later): La Trobe result verified and honours label removed; public CV PDF and booking link supplied; six photos supplied (Liberty Workshop Mar 2024, credit Language of Liberty Institute; 2023 innovation session; BIC Startups seed-fund agreement; NYEF MoU; ICCD Hetauda Feb 2024; Demo Day desk photo as a spare). Photos of school students, family and ID documents in the Mac folder were deliberately not used.
+- 2026-12-11: Services-first positioning restored; confirmed numbers added; reply time 24 h; delivery mode stated; booking slot added; Chitwan paper marked under review with new title; Industry Connect dated 2019–present; 2022 working-paper entry removed; duplicate "Biography" heading fixed; privacy last-updated date added; CV download and photos added when files are supplied.

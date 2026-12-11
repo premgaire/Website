@@ -38,6 +38,14 @@ const projects = defineCollection({
     collaborators: z.array(z.string()).default([]),
     summary: z.string(),
     link: z.string().url().optional(),
+    // Optional photo shown under the entry (file in public/images/)
+    photo: z.object({
+      src: z.string(),
+      alt: z.string(),
+      width: z.number(),
+      height: z.number(),
+      caption: z.string().optional(),
+    }).optional(),
     order: z.number().default(100), // lower numbers appear first
   }),
 });

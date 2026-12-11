@@ -4,12 +4,13 @@
 #  To add a service, copy a whole block and edit it. To hide one, delete it.
 #  "id" becomes the web address: premgaire.com.np/services/#startup-mentoring
 #  Lists (forWho, offers, formats) can have any number of lines.
+#  "photo" is optional: a picture shown in that service's section.
 # ─────────────────────────────────────────────────────────────
 
 intro: "Whether you are building a startup, running a small business, or leading a college or development program, I help people build entrepreneurial skills and ventures they can use the next day. Choose a service below, or write to me and we will shape something together."
 
 # Shown at the bottom of the Services page
-pricing: "Fees depend on the format, length and group size. Write to me with a short description of what you need, and I will reply with options and a quote."
+pricing: "Fees depend on the format, length and group size. Sessions are in person in Chitwan and across Nepal; paid online sessions are available on request. Write to me with a short description of what you need, and I will reply within 24 hours with options and a quote."
 
 services:
   - id: startup-mentoring
@@ -81,6 +82,12 @@ services:
       - "Career vision: choosing between employment and entrepreneurship"
       - "Startup culture and trends in Nepal; hands-on business simulation"
     formats: ["2-hour session", "Half day", "Full day", "Multi-day bootcamp"]
+    photo:
+      src: "/images/training-session-2023.jpg"
+      alt: "Prem Gaire speaking with a microphone beside a slide titled \"Defining Innovation\""
+      width: 1200
+      height: 800
+      caption: "Entrepreneurship and innovation session, 2023"
     evidence: "Recent workshops for Agriculture and Forestry University, SOS Children's Village, Better Chitwan, Gurukul College and the Language of Liberty Institute."
     cta: "Book a workshop"
 
@@ -98,5 +105,5 @@ services:
       - "Faculty sessions on activity-based teaching, the case method and classroom simulations"
       - "Talks and panels on startups, innovation and industry–academia partnership"
     formats: ["Guest lecture", "Masterclass", "Panel or keynote", "Faculty workshop"]
-    evidence: "Lecturer since 2019, teaching six courses; my MVP-based startup simulation is backed by published research (The Lumbini Journal of Business and Economics, 2026)."
+    evidence: "Lecturer since 2019, teaching across BBA, BHM and MBA programmes; my MVP-based startup simulation is backed by published research (The Lumbini Journal of Business and Economics, 2026)."
     cta: "Invite me to speak or teach"

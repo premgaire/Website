@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import data from '../data/services.yaml';
 import profile from '../data/profile.yaml';
+import Photo from '../components/Photo.astro';
+import BookingButton from '../components/BookingButton.astro';
 
 const mailto = (subject: string) => `mailto:${profile.email}?subject=${encodeURIComponent(subject)}`;
 
@@ -35,10 +37,18 @@ const jsonLd = {
       <ul class="service-jump" aria-label="Services on this page">
         {data.services.map((s: any) => <li><a href={`#${s.id}`}>{s.title}</a></li>)}
       </ul>
+      <ul class="figures compact">
+        <li><strong>1,200+</strong><span>students taught since 2019</span></li>
+        <li><strong>~600</strong><span>workshop participants</span></li>
+      </ul>
+      <Photo class="page-photo" src="/images/workshop-liberty-2024.jpg" width={1080} height={720}
+        alt="Prem Gaire presenting to workshop participants seated at tables in a hotel conference room"
+        caption="Liberty Workshop, Chitwan, March 2024. Photo: Language of Liberty Institute" />
     </header>
 
     {data.services.map((s: any, i: number) => (
       <Section title={s.title} id={s.id} note={s.short}>
+        {s.photo && <Photo class="section-photo" {...s.photo} />}
         <p class="service-lead">{s.description}</p>
         <div class="service-cols">
           <div>
@@ -64,7 +74,10 @@ const jsonLd = {
     <Section title="Fees and next steps" id="fees" tint>
       <p>{data.pricing}</p>
       <p>Email <a href={`mailto:${profile.email}`}>{profile.email}</a>, or see the <a href="/contact/">contact page</a>.</p>
-      <a class="btn" href={mailto('Enquiry from premgaire.com.np')}>Get in touch</a>
+      <div class="btn-row">
+        <a class="btn" href={mailto('Enquiry from premgaire.com.np')}>Get in touch</a>
+        <BookingButton ghost />
+      </div>
     </Section>
   </div>
 </BaseLayout>

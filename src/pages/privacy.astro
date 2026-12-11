@@ -8,7 +8,8 @@ import profile from '../data/profile.yaml';
     <header class="page-head">
       <span class="eyebrow">Privacy</span>
       <h1>Privacy notice</h1>
-      <p>This website is a personal academic and professional site. It has no user accounts, forms or advertising.</p>
+      <p>This website is a personal academic and professional site. It has no user accounts or advertising.</p>
+      <p class="entry-meta">Last updated: 11 December 2026</p>
     </header>
 
     <Section title="Analytics" id="analytics">
@@ -22,6 +23,18 @@ import profile from '../data/profile.yaml';
       <div class="prose">
         <p>If you write to me at <a href={`mailto:${profile.email}`}>{profile.email}</a>, I use your message and contact details to reply to you.</p>
       </div>
+    </Section>
+
+    {profile.booking && (
+      <Section title="Booking" id="booking">
+        <div class="prose">
+          <p>If you book a call through my booking page, Google Calendar collects your name, email and the time you choose, and shares them with me so we can meet. Google processes this under its own privacy policy.</p>
+        </div>
+      </Section>
+    )}
+
+    <Section title="Photos" id="photos">
+      <div class="prose"><p>Photos are of events I took part in; event photos are credited to their organisers.</p></div>
     </Section>
 
     <Section title="Questions" id="questions">
