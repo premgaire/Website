@@ -58,4 +58,4 @@ The Services page (`src/data/services.yaml`) is built from the service copy appr
 
 ## Google Tag Manager
 
-The container `GTM-P59FWP2H` is installed on every page. Tag Manager on its own records nothing: inside tagmanager.google.com, the container needs a **Google tag** (with your GA4 Measurement ID, `G-…`) firing on **All Pages**, and the container must be **published**. Use *Preview* in Tag Manager to confirm that it fires on premgaire.com.np.
+✅ **Working (confirmed 12 Dec 2026):** a visit to the live site appears in the GA4 Realtime report. The container `GTM-P59FWP2H` is installed on every page. Tag Manager on its own records nothing: inside tagmanager.google.com, the container needs a **Google tag** (with your GA4 Measurement ID, `G-…`) firing on **All Pages**, and the container must be **published**. Use *Preview* in Tag Manager to confirm that it fires on premgaire.com.np.
