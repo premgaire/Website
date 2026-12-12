@@ -28,7 +28,7 @@ The repository is `premgaire/website`.
 In Cloudflare, open **premgaire.com.np → DNS → Records**.
 
 **First, look at what is already there.**
-- **Keep** any `MX` records and any `TXT` records containing `v=spf1`, `DKIM` or `_dmarc`. Those handle email.
+- **Keep** any `MX` records and any `TXT` records containing `v=spf1`, `DKIM` or `_dmarc`. Those handle email. Cloudflare Email Routing is set up for namaste@premgaire.com.np (confirmed 12 Dec 2026), and its MX and TXT records must stay.
 - **Remove or edit** only records that conflict with the ones below: any other `A`, `AAAA` or `CNAME` record on the name `premgaire.com.np` (shown as `@`) or `www`. These may be placeholders that Cloudflare or the registrar created. Note down what you delete.
 
 **Then make sure exactly these records exist:**

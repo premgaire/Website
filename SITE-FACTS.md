@@ -2,7 +2,7 @@
 
 The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
 
-Last updated: 11 December 2026 (confirmed by Prem in chat)
+Last updated: 12 December 2026 (confirmed by Prem in chat)
 
 ## Positioning
 
@@ -34,7 +34,7 @@ Last updated: 11 December 2026 (confirmed by Prem in chat)
 
 ## Contact and booking
 
-- Email: namaste@premgaire.com.np
+- Email: namaste@premgaire.com.np (receiving mail: forwarding set up in Cloudflare Email Routing, confirmed by Prem 12 Dec 2026). Keep the Email Routing MX and TXT records in Cloudflare DNS; do not change or delete them.
 - Reply time: within 24 hours
 - Phone: not published. Prem's personal number must never appear on the site. If a number is ever added, only the office number, and only with Prem's approval.
 - Booking: free 30-minute intro call on Google Meet, booked through Prem's personal Google Calendar (premgaire.2007@gmail.com; the page shows only "Prem Gaire"). Weekdays Mon–Fri, 16:00–18:00 Nepal time. Link: https://calendar.google.com/calendar/appointments/schedules/AcZssZ0hvY5laaGGDCFxpCiXZ5PCZAVKZrecy9daz5kYgS1cxyQucnqoONQH_Nt3cnHX0G1b9QLY6dh1 (set in `src/data/profile.yaml` → `booking`).
@@ -88,6 +88,7 @@ Do not state a course count on the site.
 
 ## Change log
 
+- 2026-12-12 (Claude Code): Prem confirmed that Cloudflare Email Routing for namaste@premgaire.com.np is set up; recorded here, in CONTENT-REVIEW.md and in DEPLOYMENT.md. The 11 Dec update is live (commit 7e93f95). Still open: CONTENT-REVIEW items 1, 2, 3, 5, 8, 10, 11, 12, S4, S5; GA4 tag inside GTM. The merged `site-update-2026-12-11` branch has been deleted by Prem.
 - 2026-12-11 (Claude Code): Site updated to match this file. Services-first tagline, description, lead and menu order; home page reordered with a new "Track record" section (1,200+, ~600, 30+, 7+); 1,200+ and ~600 added to Services and Entrepreneurship; Industry Connect 2019–present (project, new CV entry, About, short bio, home intro, figure notes); delivery mode and 24-hour reply in services pricing and on Contact; booking button (Contact, Services, home) and booking paragraph on Privacy; Chitwan paper retitled and "Under review"; 2022 working-paper talk removed; courses list replaced and course counts removed; About h1 now shows the name; Privacy "Last updated", Photos line and "no user accounts or advertising"; CV PDF and five photos placed (demo-day photo kept as a spare); La Trobe line replaced, no "Honours". CONTENT-REVIEW items 4, 6, 7, 9, S1–S3 ticked. Still open: CONTENT-REVIEW items 1, 2, 3, 5, 8, 10, 11, 12, S4, S5; GA4 tag inside GTM; Email Routing for namaste@.
 - 2026-12-11 (later): La Trobe result verified and honours label removed; public CV PDF and booking link supplied; six photos supplied (Liberty Workshop Mar 2024, credit Language of Liberty Institute; 2023 innovation session; BIC Startups seed-fund agreement; NYEF MoU; ICCD Hetauda Feb 2024; Demo Day desk photo as a spare). Photos of school students, family and ID documents in the Mac folder were deliberately not used.
 - 2026-12-11: Services-first positioning restored; confirmed numbers added; reply time 24 h; delivery mode stated; booking slot added; Chitwan paper marked under review with new title; Industry Connect dated 2019–present; 2022 working-paper entry removed; duplicate "Biography" heading fixed; privacy last-updated date added; CV download and photos added when files are supplied.

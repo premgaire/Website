@@ -42,7 +42,7 @@ Nothing has been invented. Where a source was silent or ambiguous, the item is l
 
 ## Professional email
 
-The site uses **namaste@premgaire.com.np** everywhere (it is set once, in `src/data/profile.yaml`). Make sure this mailbox actually receives mail. The free option is Cloudflare **Email Routing** (Cloudflare → *Email → Email Routing*): create `namaste@premgaire.com.np` and forward it to your Gmail. Cloudflare adds the required MX and TXT records automatically. Send yourself a test email after setting it up.
+The site uses **namaste@premgaire.com.np** everywhere (it is set once, in `src/data/profile.yaml`). ✅ **Done (confirmed 12 Dec 2026):** mail to this address is forwarded by Cloudflare **Email Routing** (Cloudflare → *Email → Email Routing*). Its MX and TXT records in Cloudflare DNS must stay in place.
 
 ## Services (added November 2026)
 
