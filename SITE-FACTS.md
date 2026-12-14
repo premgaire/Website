@@ -83,11 +83,13 @@ Do not state a course count on the site.
 
 ## Privacy
 
-- Site uses Google Tag Manager (GTM-P59FWP2H) and Google Analytics 4. Working: Prem confirmed on 12 Dec 2026 that a visit to the live site shows in the GA4 Realtime report. No advertising on this site (AdSense goes on a separate content site, not here).
+- Site uses Google Tag Manager (GTM-P59FWP2H) and Google Analytics 4. Working: Prem confirmed on 12 Dec 2026 that a visit to the live site shows in the GA4 Realtime report.
+- Advertising: Google AdSense, publisher ID ca-pub-2456507055874040 (decided by Prem 14 Dec 2026; replaces the earlier "no advertising on this site" decision). Script on every page of the live site (`adsenseClient` in `src/data/profile.yaml`); `public/ads.txt` contains `google.com, pub-2456507055874040, DIRECT, f08c47fec0942fa0`. Ads run in full until Google approves the site; after approval Prem will ask for ads to be disabled on this site. Privacy page has an "Advertising" section.
 - Privacy page shows a "Last updated" date; update it whenever the notice changes.
 
 ## Change log
 
+- 2026-12-14 (Claude Code): Google AdSense added at Prem's request (script on every page, `public/ads.txt`, Advertising section and new date on the Privacy page; CLAUDE.md rule updated). Still open: in AdSense, add premgaire.com.np under Sites and request review; switch on Auto ads; publish a Google-certified consent message for EEA, UK and Switzerland (Privacy & messaging); after approval, disable ads on this site when Prem asks.
 - 2026-12-12 (Claude Code): Google Analytics confirmed working (Prem saw his own mobile visit in GA4 Realtime). No open items remain from CONTENT-REVIEW.md or the set-up.
 - 2026-12-12 (later, Claude Code): Prem reviewed the remaining CONTENT-REVIEW items (1, 2, 3, 5, 8, 10, 11, 12, S4, S5) and is happy with the site as it stands; all marked "kept as is". Still open: confirm a GA4 Google tag is set up and published inside GTM container GTM-P59FWP2H.
 - 2026-12-12 (Claude Code): Prem confirmed that Cloudflare Email Routing for namaste@premgaire.com.np is set up; recorded here, in CONTENT-REVIEW.md and in DEPLOYMENT.md. The 11 Dec update is live (commit 7e93f95). Still open: CONTENT-REVIEW items 1, 2, 3, 5, 8, 10, 11, 12, S4, S5; GA4 tag inside GTM. The merged `site-update-2026-12-11` branch has been deleted by Prem.

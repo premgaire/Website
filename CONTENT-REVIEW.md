@@ -59,3 +59,14 @@ The Services page (`src/data/services.yaml`) is built from the service copy appr
 ## Google Tag Manager
 
 ✅ **Working (confirmed 12 Dec 2026):** a visit to the live site appears in the GA4 Realtime report. The container `GTM-P59FWP2H` is installed on every page. Tag Manager on its own records nothing: inside tagmanager.google.com, the container needs a **Google tag** (with your GA4 Measurement ID, `G-…`) firing on **All Pages**, and the container must be **published**. Use *Preview* in Tag Manager to confirm that it fires on premgaire.com.np.
+
+## Google AdSense (added 14 December 2026)
+
+AdSense (`ca-pub-2456507055874040`) is installed on every page, with `public/ads.txt`, and the Privacy page has an "Advertising" section. To finish in your AdSense account:
+
+| # | Item |
+|---|---|
+| A1 | **Add the site:** *Sites → Add site* → `premgaire.com.np`, then **Request review**. Google checks the script and ads.txt. |
+| A2 | **Turn on Auto ads** for the site (*Ads → By site*), so ads show while the site is under review and afterwards. |
+| A3 | **Consent message:** *Privacy & messaging → European regulations* → create and publish the GDPR message. Google requires a certified consent message for visitors from the EEA, the UK and Switzerland. |
+| A4 | **After approval:** tell Claude when you want ads disabled on this site. |

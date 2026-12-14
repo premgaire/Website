@@ -57,6 +57,8 @@ const person = {
 };
 // Google Tag Manager: only on the live (production) build, never in local previews.
 const gtmId: string = import.meta.env.PROD ? (profile.gtmId ?? '') : '';
+// Google AdSense: only on the live (production) build, never in local previews.
+const adsenseClient: string = import.meta.env.PROD ? (profile.adsenseClient ?? '') : '';
 const schemas = [person, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];
 ---
 <!doctype html>
@@ -68,6 +70,9 @@ const schemas = [person, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]
       <script is:inline define:vars={{ gtmId }}>
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtmId);
       </script>
+    )}
+    {adsenseClient && (
+      <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossorigin="anonymous"></script>
     )}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />

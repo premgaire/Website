@@ -68,3 +68,8 @@ googleSiteVerification: ""
 # Google Tag Manager container ID (traffic analytics). Loads only on the live site.
 # Leave empty ("") to switch tracking off.
 gtmId: "GTM-P59FWP2H"
+
+# Google AdSense publisher ID. Loads the AdSense script on every page of the live site.
+# Leave empty ("") to remove the script. To stop ads only, switch off Auto ads in your
+# AdSense account instead. Keep public/ads.txt in place while AdSense is in use.
+adsenseClient: "ca-pub-2456507055874040"

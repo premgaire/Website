@@ -137,6 +137,15 @@ Every "enquire" button opens the visitor's email app with a subject such as "Sta
 
 The container ID is set in `src/data/profile.yaml` as `gtmId: "GTM-P59FWP2H"`. Tracking runs only on the live site, never on local previews. To switch it off, set `gtmId: ""`. What is measured, such as Google Analytics page views, is configured inside Google Tag Manager itself, not in this website. The privacy notice is at `src/pages/privacy.astro`; update it if you add other tracking, and change its "Last updated" date whenever the notice changes.
 
+## 11. Advertising (Google AdSense)
+
+The publisher ID is set in `src/data/profile.yaml` as `adsenseClient: "ca-pub-2456507055874040"`. The AdSense script then loads on every page of the live site (never on local previews). `public/ads.txt` must stay in place and match your AdSense account; it is served at premgaire.com.np/ads.txt.
+
+- **Where ads appear** is controlled in your AdSense account (*Ads → By site → Auto ads*), not in this website.
+- **To stop showing ads** but keep the site approved: switch off Auto ads for premgaire.com.np in AdSense. Nothing changes here.
+- **To remove AdSense completely:** set `adsenseClient: ""`, delete `public/ads.txt`, remove the "Advertising" section from `src/pages/privacy.astro` and update its "Last updated" date.
+- **Consent:** visitors from the EEA, the UK and Switzerland must see a Google-certified consent message. The simplest is AdSense's own *Privacy & messaging → European regulations* message; publish it from your AdSense account.
+
 ## If something breaks
 
 - **Red cross in Actions:** click it, then click **build** to see the message. It usually names the file and line, for example a missing quote or wrong indentation in a YAML file, or a `type:` that isn't one of the allowed words. Fix that file and commit again. The live site stays on the last working version until then.
