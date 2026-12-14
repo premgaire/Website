@@ -81,8 +81,11 @@ const schemas = [person, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]
     {noindex && <meta name="robots" content="noindex" />}
     {profile.googleSiteVerification && <meta name="google-site-verification" content={profile.googleSiteVerification} />}
 
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title={`${profile.name} — Insights`} href="/insights/rss.xml" />
     <meta name="theme-color" content="#fdfbf9" media="(prefers-color-scheme: light)" />

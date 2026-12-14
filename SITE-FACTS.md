@@ -96,6 +96,7 @@ Do not state a course count on the site.
 
 ## Change log
 
+- 2026-12-14 (later, Claude Code): Full favicon set added to premgaire.com.np (favicon.ico 16/32/48, outlined SVG, 96/192/512 PNG, Apple touch icon, web manifest) because AdSense reported a missing site logo; same crimson "PG" mark as before.
 - 2026-12-14 (later, Claude Code): BHM textbook is published at bhm.premgaire.com.np, so it is removed from "Keep off the site" and recorded in a new "BHM textbook site" section (no single full-book download). BHM site address fixed to bhm.premgaire.com.np in premgaire/BHM-Entrepreneurship. Still open: AdSense consent message (Prem doing it); AdSense review of premgaire.com.np; Prem to decide whether the seven chapter-notes PDFs on the BHM site, which together make up the full book, are acceptable.
 - 2026-12-14 (Claude Code): Google AdSense added at Prem's request (script on every page, `public/ads.txt`, Advertising section and new date on the Privacy page; CLAUDE.md rule updated). Still open: in AdSense, add premgaire.com.np under Sites and request review; switch on Auto ads; publish a Google-certified consent message for EEA, UK and Switzerland (Privacy & messaging); after approval, disable ads on this site when Prem asks.
 - 2026-12-12 (Claude Code): Google Analytics confirmed working (Prem saw his own mobile visit in GA4 Realtime). No open items remain from CONTENT-REVIEW.md or the set-up.
