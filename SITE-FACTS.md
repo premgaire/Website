@@ -2,7 +2,7 @@
 
 The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
 
-Last updated: 12 December 2026 (confirmed by Prem in chat)
+Last updated: 14 December 2026 (confirmed by Prem in chat)
 
 ## Positioning
 
@@ -65,9 +65,16 @@ Do not state a course count on the site.
 - In preparation: "Mapping Startup Opportunities and Challenges in Chitwan: An Industry–Academia–Government Perspective"
 - Ongoing funded project: ICT integration in business-school classrooms in Chitwan (co-investigator).
 
+## BHM textbook site (bhm.premgaire.com.np)
+
+- Prem's BHM textbook, "Fundamentals of Entrepreneurship: A Hospitality and Tourism Perspective" (Pokhara University BHM MGT 312), is published on the web at https://bhm.premgaire.com.np (repository premgaire/BHM-Entrepreneurship, deployed on Cloudflare). It is no longer a "keep off" item: premgaire.com.np may link to it and show it for download.
+- Downloads: the whole book is NOT offered as a single download, on the BHM site or here. Material is offered chapter by chapter (notes, slides, case briefs, past-question solutions) plus course files.
+- The site's own address is https://bhm.premgaire.com.np (canonical links, sitemap and robots.txt; fixed 14 Dec 2026, previously bhm-entrepreneurship.pages.dev).
+- AdSense: same publisher ID (ca-pub-2456507055874040), script on every page, its own ads.txt and privacy page. This is the site meant for ads; it is covered by the premgaire.com.np approval in AdSense.
+
 ## Keep off the site until Prem says otherwise
 
-- ESP and Startup Enterprise Loan status review, Everest/mountain tourism manuscript, homestay paper, BHM textbook draft
+- ESP and Startup Enterprise Loan status review, Everest/mountain tourism manuscript, homestay paper
 - The November 2026 startup-loan op-ed and the ten-article op-ed collection (not yet published in print)
 - The 25 Nov 2022 working-paper presentation (no title, not published): removed from the site
 - Referees, personal phone, personal email, home ward address, government ID details
@@ -89,6 +96,7 @@ Do not state a course count on the site.
 
 ## Change log
 
+- 2026-12-14 (later, Claude Code): BHM textbook is published at bhm.premgaire.com.np, so it is removed from "Keep off the site" and recorded in a new "BHM textbook site" section (no single full-book download). BHM site address fixed to bhm.premgaire.com.np in premgaire/BHM-Entrepreneurship. Still open: AdSense consent message (Prem doing it); AdSense review of premgaire.com.np; Prem to decide whether the seven chapter-notes PDFs on the BHM site, which together make up the full book, are acceptable.
 - 2026-12-14 (Claude Code): Google AdSense added at Prem's request (script on every page, `public/ads.txt`, Advertising section and new date on the Privacy page; CLAUDE.md rule updated). Still open: in AdSense, add premgaire.com.np under Sites and request review; switch on Auto ads; publish a Google-certified consent message for EEA, UK and Switzerland (Privacy & messaging); after approval, disable ads on this site when Prem asks.
 - 2026-12-12 (Claude Code): Google Analytics confirmed working (Prem saw his own mobile visit in GA4 Realtime). No open items remain from CONTENT-REVIEW.md or the set-up.
 - 2026-12-12 (later, Claude Code): Prem reviewed the remaining CONTENT-REVIEW items (1, 2, 3, 5, 8, 10, 11, 12, S4, S5) and is happy with the site as it stands; all marked "kept as is". Still open: confirm a GA4 Google tag is set up and published inside GTM container GTM-P59FWP2H.
