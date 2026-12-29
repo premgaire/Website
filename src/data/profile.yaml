@@ -55,6 +55,20 @@ email: "namaste@premgaire.com.np"
 # "Booking" paragraph. Leave empty ("") to hide all of them.
 booking: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0hvY5laaGGDCFxpCiXZ5PCZAVKZrecy9daz5kYgS1cxyQucnqoONQH_Nt3cnHX0G1b9QLY6dh1"
 
+# Prem's free learning sites (sister sites on premgaire.com.np subdomains; see SITE-FACTS.md).
+# Shown on the home page ("Free learning sites"), the Teaching page and in the footer.
+learningSites:
+  - name: "BizLab"
+    short: "BizLab"
+    url: "https://biz.premgaire.com.np/"
+    audience: "BBA and MBA business students"
+    text: "Free course pages, Nepali business cases and interactive tools (SimLab, CaseDeck, PitchReady and more) for entrepreneurship and business courses."
+  - name: "BHM Entrepreneurship textbook"
+    short: "BHM textbook"
+    url: "https://bhm.premgaire.com.np/"
+    audience: "Pokhara University BHM students (MGT 312)"
+    text: "My textbook Fundamentals of Entrepreneurship: A Hospitality and Tourism Perspective, free online chapter by chapter, with Nepal hospitality cases, quizzes and past papers."
+
 links:
   linkedin: "https://www.linkedin.com/in/premgaire/"
   scholar: "https://scholar.google.com/citations?user=7hlEDGgAAAAJ&hl=en"

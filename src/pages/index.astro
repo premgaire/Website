@@ -64,6 +64,18 @@ const paragraphs = profile.intro.trim().split(/\n\s*\n/);
       <a class="more-link" href="/entrepreneurship/">Entrepreneurship and innovation work</a>
     </Section>
 
+    <Section title="Free learning sites" id="learning-sites" note="Course material, cases and tools I write for students, free to use.">
+      <ul class="site-cards">
+        {profile.learningSites.map((site: any) => (
+          <li>
+            <a href={site.url} target="_blank" rel="noopener">{site.name}</a>
+            <span class="site-for">For {site.audience}</span>
+            <p>{site.text}</p>
+          </li>
+        ))}
+      </ul>
+    </Section>
+
     <Section title="Research interests" id="interests">
       <ul class="inline-list">{profile.researchInterests.map((i: string) => <li>{i}</li>)}</ul>
       <a class="more-link" href="/research/">Research agenda and projects</a>

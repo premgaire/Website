@@ -17,5 +17,6 @@ const volumeInfo = [p.volume && (p.issue ? `${p.volume}(${p.issue})` : p.volume)
     {p.doi && <a href={doiUrl(p.doi)} target="_blank" rel="noopener">DOI: {p.doi}</a>}
     {!p.doi && p.url && <a href={p.url} target="_blank" rel="noopener">View</a>}
     {p.pdf && <a href={p.pdf}>PDF</a>}
+    {p.related.map((r) => <a href={r.url} target="_blank" rel="noopener">{r.label}</a>)}
   </div>
 </li>

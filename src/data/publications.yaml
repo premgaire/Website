@@ -11,10 +11,12 @@
 #    thesis         – thesis or dissertation
 #
 #  Optional lines (delete if not needed): volume, issue, pages, doi,
-#  url, pdf, summary, featured.
+#  url, pdf, summary, featured, related.
 #  doi: write only the DOI itself (10.xxxx/...), not the full link.
 #  pdf: put the PDF in public/documents/ and write "/documents/name.pdf"
 #  featured: true  → also shown on the home page
+#  related: links to pages on Prem's own sites that put the topic into practice,
+#    each with "- label:" and "url:" (shown after the DOI link)
 #  Opinion articles go in src/content/articles/ instead.
 # ─────────────────────────────────────────────────────────────
 
@@ -30,6 +32,9 @@
   doi: "10.3126/ljbe.v14i1.92490"
   summary: "Studies how MBA graduates experienced a classroom startup simulation in which they built and pitched a minimum viable product (MVP)."
   featured: true
+  related:
+    - label: "Try an online startup simulation: SimLab on BizLab"
+      url: "https://biz.premgaire.com.np/toolkit/simlab/"
 
 - id: gaire-tiwari-2025-incubators
   type: journal

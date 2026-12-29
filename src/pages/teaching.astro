@@ -27,6 +27,18 @@ const label = (a: any) => a.dateLabel ?? formatDate(a.date, 'short');
       <ul class="inline-list">{activities.courses.map((c: string) => <li>{c}</li>)}</ul>
     </Section>
 
+    <Section title="Free learning sites" id="learning-sites" note="Course material for my students, open to everyone.">
+      <ul class="site-cards">
+        {profile.learningSites.map((site: any) => (
+          <li>
+            <a href={site.url} target="_blank" rel="noopener">{site.name}</a>
+            <span class="site-for">For {site.audience}</span>
+            <p>{site.text}</p>
+          </li>
+        ))}
+      </ul>
+    </Section>
+
     <Section title="Pedagogical approaches" id="approaches">
       <ul class="inline-list">
         <li>Workshop (activity-based) model</li><li>Case method</li><li>Projects</li><li>Experiential learning</li><li>Role-play simulations</li><li>MVP-based startup simulation</li>

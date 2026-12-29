@@ -73,6 +73,8 @@ const publications = defineCollection({
     pdf: z.string().optional(), // a file in public/documents/, e.g. /documents/paper.pdf
     summary: z.string().optional(),
     featured: z.boolean().default(false), // show on the home page
+    // Pages on Prem's own sites where readers can try the idea, e.g. BizLab's SimLab
+    related: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
   }),
 });
 

@@ -2,7 +2,7 @@
 
 The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
 
-Last updated: 14 December 2026 (confirmed by Prem in chat)
+Last updated: 29 December 2026 (BizLab and cross-links added by Claude Code at Prem's request)
 
 ## Positioning
 
@@ -72,6 +72,12 @@ Do not state a course count on the site.
 - The site's own address is https://bhm.premgaire.com.np (canonical links, sitemap and robots.txt; fixed 14 Dec 2026, previously bhm-entrepreneurship.pages.dev).
 - AdSense: same publisher ID (ca-pub-2456507055874040), script on every page, its own ads.txt and privacy page. This is the site meant for ads; it is covered by the premgaire.com.np approval in AdSense.
 
+## BizLab (biz.premgaire.com.np)
+
+- BizLab is Prem's free site for BBA and MBA business courses: course pages, Nepali business cases and interactive tools (SimLab, CaseDeck, PitchReady, 7-Day SME Reset and others). Address https://biz.premgaire.com.np (repository premgaire/BizLab, deployed on Cloudflare).
+- premgaire.com.np links to BizLab and to the BHM textbook site from the home page ("Free learning sites"), the Teaching page and the footer (list in `src/data/profile.yaml` → `learningSites`). Both sites link back to premgaire.com.np.
+- The MVP startup simulation paper links to BizLab's SimLab as a related online simulation. SimLab is not presented as the simulation the paper studied (that was a physical classroom simulation).
+
 ## Keep off the site until Prem says otherwise
 
 - ESP and Startup Enterprise Loan status review, Everest/mountain tourism manuscript, homestay paper
@@ -95,6 +101,8 @@ Do not state a course count on the site.
 - Privacy page shows a "Last updated" date; update it whenever the notice changes.
 
 ## Change log
+
+- 2026-12-29 (Claude Code): Cross-links to the sister sites, following the December 2026 Search Console audit (BizLab repo, docs/gsc_seo_audit_2026-12.md, section 3). New "BizLab" section above. Home page and Teaching page get a "Free learning sites" section (BizLab and the BHM textbook), the footer links to both, and publications can now carry `related` links (MVP paper → SimLab). Still open: re-check in Search Console in late January 2027 whether the sister sites gain impressions from these links.
 
 - 2026-12-14 (later, Claude Code): Full favicon set added to premgaire.com.np (favicon.ico 16/32/48, outlined SVG, 96/192/512 PNG, Apple touch icon, web manifest) because AdSense reported a missing site logo; same crimson "PG" mark as before.
 - 2026-12-14 (later, Claude Code): BHM textbook is published at bhm.premgaire.com.np, so it is removed from "Keep off the site" and recorded in a new "BHM textbook site" section (no single full-book download). BHM site address fixed to bhm.premgaire.com.np in premgaire/BHM-Entrepreneurship. Still open: AdSense consent message (Prem doing it); AdSense review of premgaire.com.np; Prem to decide whether the seven chapter-notes PDFs on the BHM site, which together make up the full book, are acceptable.
