@@ -164,6 +164,14 @@ main { display: block; padding-bottom: 3rem; }
 .entry-links a { text-decoration: none; }
 .entry-links a:hover { text-decoration: underline; }
 
+/* Abstract, keywords and citation box under a publication */
+.pub-details { margin-top: 0.6rem; font-size: 0.93rem; }
+.pub-details summary { cursor: pointer; font-weight: 500; color: var(--accent); width: fit-content; }
+.pub-details summary:hover { text-decoration: underline; }
+.pub-details[open] summary { margin-bottom: 0.4rem; }
+.pub-details p { margin: 0.45rem 0 0; color: var(--ink-soft); line-height: 1.6; max-width: 70ch; }
+.pub-details .pub-cite a { overflow-wrap: anywhere; }
+
 /* Dated rows: date column + content */
 .dated { list-style: none; padding: 0; margin: 0; }
 .dated li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.25rem; padding: 0.85rem 0; border-bottom: 1px solid var(--rule); margin: 0; }

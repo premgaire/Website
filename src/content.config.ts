@@ -38,6 +38,9 @@ const projects = defineCollection({
     collaborators: z.array(z.string()).default([]),
     summary: z.string(),
     link: z.string().url().optional(),
+    // id of the matching entry in src/data/publications.yaml, once the project is published.
+    // The entry then shows the full citation, abstract and keywords.
+    publication: z.string().optional(),
     // Optional photo shown under the entry (file in public/images/)
     photo: z.object({
       src: z.string(),
@@ -72,6 +75,13 @@ const publications = defineCollection({
     url: z.string().url().optional(),
     pdf: z.string().optional(), // a file in public/documents/, e.g. /documents/paper.pdf
     summary: z.string().optional(),
+    // Optional details used for the APA citation, the abstract box and Google Scholar / schema.org data
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(), // publication date, e.g. 2026-12-29
+    authorNames: z.array(z.string()).optional(), // full names, e.g. ["Prem Nath Gaire", ...]
+    titleApa: z.string().optional(), // the title in APA sentence case
+    issueNote: z.string().optional(), // e.g. "Conference Special Issue"
+    abstract: z.string().optional(),
+    keywords: z.array(z.string()).default([]),
     featured: z.boolean().default(false), // show on the home page
     // Pages on Prem's own sites where readers can try the idea, e.g. BizLab's SimLab
     related: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),

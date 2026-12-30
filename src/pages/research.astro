@@ -2,7 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import Project from '../components/Project.astro';
-import { render } from 'astro:content';
+import { render, getEntry } from 'astro:content';
+import { scholarlyArticleLd } from '../lib/scholarly';
 import profile from '../data/profile.yaml';
 import { getPage, getProjects } from '../lib/content';
 
@@ -11,8 +12,11 @@ const { Content } = await render(page!);
 const projects = await getProjects('research');
 const ongoing = projects.filter((p) => p.data.status === 'ongoing');
 const completed = projects.filter((p) => p.data.status === 'completed');
+const jsonLd = (await Promise.all(completed.filter((p) => p.data.publication).map((p) => getEntry('publications', p.data.publication!))))
+  .filter((e) => e !== undefined)
+  .map((e) => scholarlyArticleLd(e.data));
 ---
-<BaseLayout title="Research" description={`Research interests, agenda and projects of ${profile.name} on entrepreneurship education, startup innovation and startup ecosystems in Nepal.`}>
+<BaseLayout title="Research" description={`Research interests, agenda and projects of ${profile.name} on entrepreneurship education, startup innovation and startup ecosystems in Nepal.`} jsonLd={jsonLd}>
   <div class="wrap">
     <header class="page-head">
       <span class="eyebrow">Research</span>
@@ -33,7 +37,7 @@ const completed = projects.filter((p) => p.data.status === 'completed');
     </Section>
 
     {completed.length > 0 && (
-      <Section title="Completed projects" id="completed">
+      <Section title="Completed projects and publications" id="completed">
         <ul class="entries">{completed.map((p) => <Project project={p} />)}</ul>
       </Section>
     )}

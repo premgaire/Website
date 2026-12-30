@@ -11,18 +11,44 @@
 #    thesis         – thesis or dissertation
 #
 #  Optional lines (delete if not needed): volume, issue, pages, doi,
-#  url, pdf, summary, featured, related.
+#  url, pdf, summary, featured, related, date, authorNames, titleApa,
+#  issueNote, abstract, keywords.
 #  doi: write only the DOI itself (10.xxxx/...), not the full link.
 #  pdf: put the PDF in public/documents/ and write "/documents/name.pdf"
 #  featured: true  → also shown on the home page
 #  related: links to pages on Prem's own sites that put the topic into practice,
 #    each with "- label:" and "url:" (shown after the DOI link)
+#  date: publication date as YYYY-MM-DD (for Google Scholar / schema.org)
+#  authorNames: full author names, in order (for schema.org)
+#  titleApa: the title in APA sentence case, used in the "Cite (APA 7th)" line
+#  issueNote: e.g. "Conference Special Issue"
+#  abstract and keywords: shown in a collapsible box under the entry
 #  Opinion articles go in src/content/articles/ instead.
 # ─────────────────────────────────────────────────────────────
+
+- id: gaire-dawadi-libi-2026-chitwan-business-environment
+  type: journal
+  title: "Exploring the Business Environment of Chitwan Amid Global Shocks: Lived Experiences of Industrialists"
+  titleApa: "Exploring the business environment of Chitwan amid global shocks: Lived experiences of industrialists"
+  authors: "Gaire, P. N., Dawadi, M. P., & Libi, S. K."
+  authorNames: ["Prem Nath Gaire", "Min Prasad Dawadi", "Sujit Kumar Libi"]
+  year: 2026
+  date: "2026-12-29"
+  venue: "BIC Journal of Management"
+  volume: "3"
+  issue: "2"
+  pages: "312–328"
+  issueNote: "Conference Special Issue"
+  doi: "10.3126/bicjom.v3i2.104313"
+  summary: "How industrialists in Chitwan experienced COVID-19, war-driven inflation and supply-chain disruption, and why domestic policy amplified rather than cushioned these shocks."
+  keywords: ["Business environment", "Global shocks", "Polycrisis", "SWOT", "Chitwan-based industries"]
+  abstract: "Least developed countries are exposed to multiple and sometimes overlapping global shocks, yet little is known about how local industry leaders experience them. This study explores how industrialists in Chitwan, Nepal, perceive the influence of global shocks on the local business environment. Using an exploratory qualitative design, a focus group discussion guided by the SWOT framework was held with five current and former office-bearers of the Chitwan Association of Industries, and the field notes were analysed thematically. Our findings suggest that the industrialists experienced multiple shocks, including the COVID-19 pandemic, inflation driven by the Russia–Ukraine war, and the resulting supply chain disruption. However, these shocks were amplified rather than cushioned by domestic policy, particularly the abrupt Working Capital Loan Guidelines 2079 of Nepal Rastra Bank, as well as ambiguous and poorly implemented policies, corruption, and weak infrastructure. Our participants estimated that about 40% of firms had closed and another 40% operated below capacity. Firms that remained financially disciplined were seen to have survived despite the shocks. Financial discipline, utilisation of modern technology, upskilling, and ethical practices were recommended as internal factors, whereas political stability and predictable government policies were suggested as external factors for business resilience amid polycrisis."
+  featured: true
 
 - id: gaire-2026-mvp-simulation
   type: journal
   title: "MBA Graduates' Perceptions of MVP-Based Physical Startup Simulation in Entrepreneurship Education: Evidence from Nepal"
+  titleApa: "MBA graduates' perceptions of MVP-based physical startup simulation in entrepreneurship education: Evidence from Nepal"
   authors: "Gaire, P. N., Dawadi, M. P., Chapagai, R. R., & Dhungana, B. R."
   year: 2026
   venue: "The Lumbini Journal of Business and Economics"
@@ -39,6 +65,7 @@
 - id: gaire-tiwari-2025-incubators
   type: journal
   title: "Evolution and Distribution of Business Incubators: A Literature Review"
+  titleApa: "Evolution and distribution of business incubators: A literature review"
   authors: "Gaire, P. N., & Tiwari, U."
   year: 2025
   venue: "BIC Journal of Management"

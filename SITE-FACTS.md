@@ -2,7 +2,7 @@
 
 The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
 
-Last updated: 29 December 2026 (BizLab and cross-links added by Claude Code at Prem's request)
+Last updated: 30 December 2026 (Chitwan business-environment paper published; confirmed by Prem in chat)
 
 ## Positioning
 
@@ -60,8 +60,8 @@ Do not state a course count on the site.
 
 ## Research status (public)
 
-- Published: MVP startup simulation (Lumbini Journal of Business and Economics, 2026); business incubators review (BIC Journal of Management, 2025).
-- Under review (no journal name until accepted): "Exploring the Business Environment of Chitwan Amid Global Shocks: Lived Experiences of Industrialists"
+- Published: MVP startup simulation (Lumbini Journal of Business and Economics, 2026); business incubators review (BIC Journal of Management, 2025); Chitwan business environment (BIC Journal of Management, 2026, see below).
+- "Exploring the Business Environment of Chitwan Amid Global Shocks: Lived Experiences of Industrialists": published 29 December 2026 in BIC Journal of Management, Vol. 3, No. 2 (Conference Special Issue), pp. 312–328. Authors: Prem Nath Gaire, Min Prasad Dawadi and Sujit Kumar Libi. DOI 10.3126/bicjom.v3i2.104313.
 - In preparation: "Mapping Startup Opportunities and Challenges in Chitwan: An Industry–Academia–Government Perspective"
 - Ongoing funded project: ICT integration in business-school classrooms in Chitwan (co-investigator).
 
@@ -101,6 +101,8 @@ Do not state a course count on the site.
 - Privacy page shows a "Last updated" date; update it whenever the notice changes.
 
 ## Change log
+
+- 2026-12-30 (Claude Code): Chitwan business-environment paper published (BIC Journal of Management 3(2), 312–328, DOI 10.3126/bicjom.v3i2.104313). Moved from "Under review" (ongoing) to completed and published on /research/; added to publications.yaml (featured on the home page) with abstract, keywords, APA 7th citation and ScholarlyArticle structured data; new "Peer-reviewed journal articles" section on the About (CV) page. Still open: the PDF CV (`public/documents/Prem-Gaire-CV.pdf`) still lists this paper under "Work in progress (under review)"; update the Google Doc "Prem Gaire - CV (Public)" and re-export the PDF.
 
 - 2026-12-29 (Claude Code): Cross-links to the sister sites, following the December 2026 Search Console audit (BizLab repo, docs/gsc_seo_audit_2026-12.md, section 3). New "BizLab" section above. Home page and Teaching page get a "Free learning sites" section (BizLab and the BHM textbook), the footer links to both, and publications can now carry `related` links (MVP paper → SimLab). Still open: re-check in Search Console in late January 2027 whether the sister sites gain impressions from these links.
 

@@ -4,12 +4,14 @@ import Section from '../components/Section.astro';
 import { render } from 'astro:content';
 import cv from '../data/cv.yaml';
 import profile from '../data/profile.yaml';
-import { getPage } from '../lib/content';
+import { getPage, getPublications } from '../lib/content';
+import Publication from '../components/Publication.astro';
 
 const bio = await getPage('about');
 const short = await getPage('short-bio');
 const { Content: Bio } = await render(bio!);
 const { Content: Short } = await render(short!);
+const journalArticles = (await getPublications()).filter((p) => p.data.type === 'journal');
 ---
 <BaseLayout title="About" description={`Biography, education and professional experience of ${profile.name}, ${profile.jobTitle} at ${profile.affiliation}.`} type="profile">
   <div class="wrap">
@@ -46,6 +48,11 @@ const { Content: Short } = await render(short!);
           </li>
         ))}
       </ul>
+    </Section>
+
+    <Section title="Peer-reviewed journal articles" id="publications">
+      <ul class="entries">{journalArticles.map((p) => <Publication pub={p} showSummary={false} />)}</ul>
+      <a class="more-link" href="/publications/">All publications and presentations</a>
     </Section>
 
     <Section title="Grants" id="grants">

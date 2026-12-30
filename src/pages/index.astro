@@ -9,13 +9,15 @@ import BookingButton from '../components/BookingButton.astro';
 import profile from '../data/profile.yaml';
 import services from '../data/services.yaml';
 import { getArticles, getProjects, getPublications } from '../lib/content';
+import { scholarlyArticleLd } from '../lib/scholarly';
 
 const featured = (await getPublications()).filter((p) => p.data.featured);
+const jsonLd = featured.map((p) => scholarlyArticleLd(p.data));
 const current = (await getProjects('research')).filter((p) => p.data.status === 'ongoing');
 const articles = (await getArticles()).slice(0, 3);
 const paragraphs = profile.intro.trim().split(/\n\s*\n/);
 ---
-<BaseLayout>
+<BaseLayout jsonLd={jsonLd}>
   <div class="wrap">
     <div class="hero">
       <div>

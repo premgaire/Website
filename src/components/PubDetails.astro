@@ -1,0 +1,18 @@
+---
+/** Collapsible abstract, keywords and APA 7th citation for one publication. Renders nothing if there is no abstract. */
+import type { CollectionEntry } from 'astro:content';
+import { apaParts } from '../lib/scholarly';
+interface Props { pub: CollectionEntry<'publications'>['data'] }
+const { pub } = Astro.props;
+const apa = apaParts(pub);
+---
+{pub.abstract && (
+  <details class="pub-details">
+    <summary>Abstract, keywords and citation</summary>
+    <p class="pub-abstract">{pub.abstract}</p>
+    {pub.keywords.length > 0 && <p class="pub-keywords"><strong>Keywords:</strong>{' '}{pub.keywords.join(', ')}</p>}
+    <p class="pub-cite">
+      <strong>Cite (APA 7th):</strong>{' '}{apa.lead}<em>{apa.venue}{apa.volume && ', '}{apa.volume}</em>{apa.rest}{apa.url && ' '}{apa.url && <a href={apa.url} target="_blank" rel="noopener">{apa.url}</a>}
+    </p>
+  </details>
+)}

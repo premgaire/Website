@@ -1,5 +1,6 @@
 ---
 import { doiUrl } from '../lib/utils';
+import PubDetails from './PubDetails.astro';
 import type { CollectionEntry } from 'astro:content';
 interface Props { pub: CollectionEntry<'publications'>; showSummary?: boolean }
 const { pub, showSummary = true } = Astro.props;
@@ -10,7 +11,7 @@ const volumeInfo = [p.volume && (p.issue ? `${p.volume}(${p.issue})` : p.volume)
 <li class="entry">
   <h3 class="entry-title">{href ? <a href={href} target="_blank" rel="noopener">{p.title}</a> : p.title}</h3>
   <p class="entry-meta">
-    {p.authors} ({p.year}). <em>{p.venue}</em>{volumeInfo && `, ${volumeInfo}`}.
+    {p.authors} ({p.year}). <em>{p.venue}</em>{volumeInfo && `, ${volumeInfo}`}{p.issueNote && ` (${p.issueNote})`}.
   </p>
   {showSummary && p.summary && <p class="entry-desc">{p.summary}</p>}
   <div class="entry-links">
@@ -19,4 +20,5 @@ const volumeInfo = [p.volume && (p.issue ? `${p.volume}(${p.issue})` : p.volume)
     {p.pdf && <a href={p.pdf}>PDF</a>}
     {p.related.map((r) => <a href={r.url} target="_blank" rel="noopener">{r.label}</a>)}
   </div>
+  <PubDetails pub={p} />
 </li>

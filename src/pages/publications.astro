@@ -6,7 +6,8 @@ import ArticleItem from '../components/ArticleItem.astro';
 import activities from '../data/activities.yaml';
 import profile from '../data/profile.yaml';
 import { getArticles, getPublications } from '../lib/content';
-import { pubTypes, doiUrl, formatDate } from '../lib/utils';
+import { pubTypes, formatDate } from '../lib/utils';
+import { scholarlyArticleLd } from '../lib/scholarly';
 
 const pubs = await getPublications();
 const groups = (Object.keys(pubTypes) as (keyof typeof pubTypes)[])
@@ -15,15 +16,7 @@ const groups = (Object.keys(pubTypes) as (keyof typeof pubTypes)[])
 const opinion = (await getArticles()).filter((a) => a.data.outlet);
 const talks = activities.talks;
 
-const jsonLd = pubs.filter((p) => p.data.type !== 'thesis').map((p) => ({
-  '@context': 'https://schema.org',
-  '@type': 'ScholarlyArticle',
-  headline: p.data.title,
-  author: p.data.authors,
-  datePublished: String(p.data.year),
-  isPartOf: { '@type': 'Periodical', name: p.data.venue },
-  ...(p.data.doi ? { sameAs: doiUrl(p.data.doi), identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: p.data.doi } } : {}),
-}));
+const jsonLd = pubs.filter((p) => p.data.type !== 'thesis').map((p) => scholarlyArticleLd(p.data));
 ---
 <BaseLayout title="Publications" description={`Journal articles, conference presentations and opinion articles by ${profile.name}.`} jsonLd={jsonLd}>
   <div class="wrap">
