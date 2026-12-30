@@ -5,9 +5,11 @@ import profile from '../../data/profile.yaml';
 import { getArticles } from '../../lib/content';
 import { formatDate } from '../../lib/utils';
 
-// Builds a page for every article that is hosted on this site (not external links).
+// Builds a page for every article hosted on this site. An article first
+// published elsewhere (externalUrl) gets a page only when its file has body
+// text, such as an English summary of a Nepali op-ed.
 export async function getStaticPaths() {
-  const articles = (await getArticles()).filter((a) => !a.data.externalUrl);
+  const articles = (await getArticles()).filter((a) => !a.data.externalUrl || Boolean(a.body?.trim()));
   return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
 }
 
@@ -27,7 +29,7 @@ const jsonLd = {
   ...(a.outlet ? { publisher: { '@type': 'Organization', name: a.outlet } } : {}),
 };
 ---
-<BaseLayout title={a.title} description={a.summary} type="article" publishedTime={a.date.toISOString()} jsonLd={jsonLd}>
+<BaseLayout title={a.title} description={a.summary} type="article" publishedTime={a.date.toISOString()} jsonLd={jsonLd} noindex={a.noindex}>
   <article class="wrap" lang={a.language}>
     <header class="article-head">
       <a class="eyebrow" href="/insights/" style="text-decoration:none">← Insights</a>
@@ -37,8 +39,20 @@ const jsonLd = {
         {profile.name} · <time datetime={a.date.toISOString().slice(0, 10)}>{formatDate(a.date)}</time>
         {a.outlet && <> · First published in {a.outlet}</>}
       </p>
+      {a.externalUrl && <p class="entry-meta" lang="en"><a href={a.externalUrl} target="_blank" rel="noopener">Read the original article{a.outlet && <> in {a.outlet}</>}</a></p>}
     </header>
-    <div class="article-body"><Content /></div>
+    <div class="article-body" lang={a.externalUrl ? 'en' : undefined}><Content /></div>
+    {a.related.length > 0 && (
+      <aside class="article-related" lang="en" style="margin-top:2.5rem">
+        <h2>Related reading</h2>
+        {a.related.map((r) => (
+          <div class="entry">
+            <p class="entry-title"><a href={r.url}>{r.title}</a></p>
+            {r.note && <p class="entry-meta">{r.note}</p>}
+          </div>
+        ))}
+      </aside>
+    )}
     {a.tags.length > 0 && <p class="entry-meta" style="margin-top:2.5rem" lang="en">Topics: {a.tags.join(', ')}</p>}
   </article>
 </BaseLayout>

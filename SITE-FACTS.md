@@ -2,7 +2,7 @@
 
 The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
 
-Last updated: 30 December 2026 (Assistant Director role and temporary AdSense note added; confirmed by Prem in chat)
+Last updated: 30 December 2026 (Free resources page, op-ed summary stubs and six draft article outlines added; WEB-01)
 
 ## Positioning
 
@@ -78,6 +78,8 @@ Do not state a course count on the site.
 
 - BizLab is Prem's free site for BBA and MBA business courses: course pages, Nepali business cases and interactive tools (SimLab, CaseDeck, PitchReady, 7-Day SME Reset and others). Address https://biz.premgaire.com.np (repository premgaire/BizLab, deployed on Cloudflare).
 - premgaire.com.np links to BizLab and to the BHM textbook site from the home page ("Free learning sites"), the Teaching page and the footer (list in `src/data/profile.yaml` → `learningSites`). Both sites link back to premgaire.com.np.
+- `/resources/` (menu item "Free resources", after Teaching) is the hub for both learning sites: editorial prose plus 30 links, listed in `src/data/resources.yaml`. Every link was checked against the live BizLab and BHM sitemaps on 30 Dec 2026. Do not link BizLab course pages marked `status: skeleton` (they are noindex).
+- Insights stay on their own site: BizLab keeps its classroom-data article ("Beyond Lassi") and the Impact page; premgaire.com.np links to them through an article's optional `related` list rather than copying them (no duplicate content, no redirects needed).
 - The MVP startup simulation paper links to BizLab's SimLab as a related online simulation. SimLab is not presented as the simulation the paper studied (that was a physical classroom simulation).
 
 ## Keep off the site until Prem says otherwise
@@ -105,6 +107,7 @@ Do not state a course count on the site.
 
 ## Change log
 
+- 2026-12-30 (WEB-01, Claude Code): New `/resources/` page (menu: "Free resources" after Teaching) with about 690 words of prose on who BizLab and the BHM site are for and how students and teachers use them, 30 verified links, CollectionPage JSON-LD; in the sitemap. Op-eds "Effectual logic" and "How to revolutionise entrepreneurship" now have an "English summary" section marked TODO for Prem; their local pages are `noindex: true` and left out of the sitemap (the Insights list still links to Naya Patrika). Articles support optional `noindex` and `related` fields; the sitemap leaves out any article marked `noindex` or `draft`. Six `draft: true` article outlines (headings only) staged in `src/content/articles/2027-*.md`: Chitwan business environment (the 40% figures are participants' estimates), MVP simulation, incubator literature, five BIC Startups cohorts, UGC Nepal ESP, industry–academia links. BizLab Insights reviewed: nothing to move (see BizLab section). CONTENT-REVIEW item 13 added.
 - 2026-12-30 (later, Claude Code): PDF CV re-exported from the Google Doc "Prem Gaire - CV (Public)" (updated by Prem today) and placed at `public/documents/Prem-Gaire-CV.pdf`. It now shows the Assistant Director (Academic Activities, Skills and Collaboration) role, the published Chitwan paper (pp. 312–328) and BIC Startups ending Oct 2024, which closes the PDF items left open in the entries below. The Doc lists the same three bullets for the new role as the website; its first bullet reads "Plans and organizes…" (Prem's own wording in the Doc), the website keeps the approved "Plans…". Home-page profile sentence reworded so the new role is its own sentence.
 
 - 2026-12-30 (later, Claude Code): Correction from Prem: the Assistant Director, BIC Startups role ended on 15 Oct 2024, not Nov 2024. Period changed to "Nov 2019 – Oct 2024" in the roles list above and in `src/data/cv.yaml`. Year ranges such as "2019–2024" elsewhere on the site are unchanged, as Prem asked. Still open: the PDF CV still shows "Nov 2019 – Nov 2024" for this role; fix it in the Google Doc "Prem Gaire - CV (Public)" when re-exporting.

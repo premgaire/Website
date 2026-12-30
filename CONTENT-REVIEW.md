@@ -33,6 +33,8 @@ Nothing has been invented. Where a source was silent or ambiguous, the item is l
 | 11 | ✅ **Reviewed 12 Dec 2026: kept as is.** **English summaries** of the two Naya Patrika op-eds, one sentence each. | `src/content/articles/2022-*.md` → `summary` |
 | 12 | ✅ **Reviewed 12 Dec 2026: kept as is.** **Photo credit.** If the photographer requires attribution, tell me and I'll add a credit line. | `src/data/profile.yaml` → `photoAlt` / footer |
 
+| 13 | ⏳ **Open (30 Dec 2026).** **Write the two op-ed English summaries** (300–500 words each, in your own words) in `src/content/articles/2022-01-18-effectual-logic.md` and `2022-02-18-how-to-revolutionise-entrepreneurship.md`, replacing the TODO line, then delete `noindex: true`. **Six draft outlines** in `src/content/articles/2027-*.md`: write each article under its headings, set the date and summary, then change `draft: true` to `false`. | Edit the files, or send me the text |
+
 ## Deliberately not published
 
 - **"Entrepreneurship and Innovation in Nepal: Ten Perspectives for Rethinking the Future"** (Google Doc, 6 Nov 2026). It's an unpublished op-ed collection with its own newspaper publication strategy. Publishing it here first could stop newspapers accepting the articles. Once each article appears in print, add it to Insights (MAINTENANCE.md §3), with the full text or a link to the newspaper.

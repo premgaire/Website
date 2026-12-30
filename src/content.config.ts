@@ -22,6 +22,12 @@ const articles = defineCollection({
     externalUrl: z.string().url().optional(), // if the article lives on another site
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
+    // noindex: true keeps a page off search engines and out of the sitemap
+    // (used for pages that are still being written).
+    noindex: z.boolean().default(false),
+    // Optional "Related reading" links shown at the end of the article,
+    // e.g. matching BizLab cases or BHM textbook chapters.
+    related: z.array(z.object({ title: z.string(), url: z.string().url(), note: z.string().optional() })).default([]),
   }),
 });
 

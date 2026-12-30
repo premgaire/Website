@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import profile from '../data/profile.yaml';
+import resources from '../data/resources.yaml';
+
+const groups = resources.groups as { id: string; title: string; site: string; note: string; links: { title: string; url: string; text: string }[] }[];
+const all = groups.flatMap((g) => g.links);
+const pageUrl = new URL('/resources/', Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Free learning resources',
+  description: 'Free course textbooks, Nepali business cases, tools and past papers for entrepreneurship students and teachers in Nepal.',
+  url: pageUrl,
+  inLanguage: 'en',
+  author: { '@id': `${Astro.site!.href}#person`, '@type': 'Person', name: profile.name },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: all.length,
+    itemListElement: all.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.title, url: l.url })),
+  },
+};
+---
+<BaseLayout title="Free resources" description="Free course textbooks, Nepali business cases, tools, quizzes and past papers for entrepreneurship students and teachers in Nepal, on BizLab and the BHM textbook site." jsonLd={jsonLd}>
+  <div class="wrap">
+    <header class="page-head">
+      <span class="eyebrow">Free resources</span>
+      <h1>Free resources for students and teachers</h1>
+      <p>Two free learning sites I write and maintain: BizLab for business students, and an online textbook for hotel management students.</p>
+    </header>
+
+    <Section title="Why these sites exist" id="why">
+      <div class="prose">
+        <p>Most business textbooks used in Nepal were written for other countries. Their cases describe American retailers and European manufacturers, while a student in Chitwan, Pokhara or Kathmandu is trying to understand a momo shop, a homestay, a mobile wallet or a trekking company. Over the years I have built up teaching cases, exercises and tools for my own classes at Boston International College that start from Nepali businesses instead. These two sites put that material online, free, so that any student, teacher or founder can use it.</p>
+        <p>Both sites follow the Pokhara University syllabus closely, because that is what my students are examined on. But the material is written to be useful beyond one university: the cases describe real decisions, the tools work on any phone, and nothing requires an account.</p>
+      </div>
+    </Section>
+
+    <Section title="Who each site is for" id="who">
+      <div class="prose">
+        <p><strong>BizLab</strong> is for BBA and MBA students taking entrepreneurship and business courses, and for the teachers who run those courses. It holds online course textbooks for Entrepreneurship and Innovation, a library of short cases on Nepali and global businesses, and a toolkit: a startup simulation, a canvas builder, revision flashcards, a bank of problem-first startup ideas for Nepal, and a short course for small business owners on costs, pricing and credit. Founders and small business owners use the toolkit too, especially the SME Reset.</p>
+        <p><strong>The BHM textbook site</strong> publishes my book <em>Fundamentals of Entrepreneurship: A Hospitality and Tourism Perspective</em>, written for Pokhara University BHM students taking MGT 312. Every syllabus topic has its own page, with hospitality examples, illustrative venture cases set in Nepal, past exam questions with answer outlines, chapter quizzes and practical tools such as a feasibility calculator. The book is offered chapter by chapter, and the site keeps working offline once a student has visited it, which helps on unreliable connections.</p>
+        <p>The two sites are deliberately separate. BizLab covers business in general; the BHM site stays focused on hotels, restaurants and tourism. Where a topic appears on both, such as opportunity recognition or the Business Model Canvas, each page links to the other, so a student can see the same idea with general business examples and with hospitality examples.</p>
+      </div>
+    </Section>
+
+    <Section title="How students use them" id="students">
+      <div class="prose">
+        <p>The most common pattern is simple: read the textbook page for this week's topic, work through one case, then test yourself. On BizLab, that might mean reading about opportunity recognition, analysing how eSewa or Tootle spotted and defended an opportunity, and then running a round of SimLab to feel what pricing and cash-flow decisions do to a young venture. On the BHM site, it might mean reading a chapter section, trying the matching quiz in exam mode, and finishing with a past paper question under time pressure.</p>
+        <p>For examination revision, the flashcards and quizzes are the quickest route: a few minutes of active recall each day works better than rereading notes the night before. Students working on a business plan or a startup project use the canvas, the feasibility calculator and the pitch feedback tool to test their numbers and their story before they present to a jury.</p>
+      </div>
+    </Section>
+
+    <Section title="How teachers use them" id="teachers">
+      <div class="prose">
+        <p>Teachers are welcome to use any page in class. The short cases are written to be read in a few minutes and discussed in a single session, and each ends with questions that work for group discussion or written assignments. The decision drills and simulations make good ten-minute class starters: project one on the screen, let groups vote, then compare their choices with the feedback. The quizzes can be set as revision homework, since students see their own scores and nothing is collected.</p>
+        <p>If you teach a related course at another college and find a mistake, or want to suggest a Nepali business that would make a good case, please <a href="/contact/">write to me</a>. Corrections and case suggestions are always welcome.</p>
+      </div>
+    </Section>
+
+    {groups.map((g, i) => (
+      <Section tint={i % 2 === 0} title={g.title} id={g.id} note={`${g.site}: ${g.note}`}>
+        {g.links.map((l) => (
+          <div class="entry">
+            <p class="entry-title"><a href={l.url} target="_blank" rel="noopener">{l.title}</a></p>
+            <p class="entry-meta">{l.text}</p>
+          </div>
+        ))}
+      </Section>
+    ))}
+
+    <Section title="A note on privacy" id="privacy">
+      <div class="prose">
+        <p>Neither site has accounts. Quiz scores, flashcard progress and saved canvases are stored only in your own browser and are never sent to me. Both sites show advertising to help keep them free; their own privacy pages explain how that works.</p>
+      </div>
+    </Section>
+  </div>
+</BaseLayout>
