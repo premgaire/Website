@@ -1,0 +1,14 @@
+---
+/** The three entrepreneurship textbooks as cards (Teaching page and /resources/). Data: src/data/profile.yaml → textbooks. */
+import profile from '../data/profile.yaml';
+const books = profile.textbooks as { title: string; university: string; site: string; url: string; text: string }[];
+---
+<ul class="card-grid cols-3 textbook-cards">
+  {books.map((b) => (
+    <li class="card">
+      <h3><a href={b.url} target="_blank" rel="noopener">{b.title}<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+      <p class="textbook-meta">{b.university} · free on {b.site}</p>
+      <p>{b.text}</p>
+    </li>
+  ))}
+</ul>

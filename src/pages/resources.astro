@@ -3,9 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import profile from '../data/profile.yaml';
 import resources from '../data/resources.yaml';
+import Textbooks from '../components/Textbooks.astro';
 
 const groups = resources.groups as { id: string; title: string; site: string; note: string; links: { title: string; url: string; text: string }[] }[];
-const all = groups.flatMap((g) => g.links);
+const books = profile.textbooks as { title: string; url: string }[];
+const all = [...books, ...groups.flatMap((g) => g.links)];
 const pageUrl = new URL('/resources/', Astro.site).href;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -57,6 +59,10 @@ const jsonLd = {
         <p>Teachers are welcome to use any page in class. The short cases are written to be read in a few minutes and discussed in a single session, and each ends with questions that work for group discussion or written assignments. The decision drills and simulations make good ten-minute class starters: project one on the screen, let groups vote, then compare their choices with the feedback. The quizzes can be set as revision homework, since students see their own scores and nothing is collected.</p>
         <p>If you teach a related course at another college and find a mistake, or want to suggest a Nepali business that would make a good case, please <a href="/contact/">write to me</a>. Corrections and case suggestions are always welcome.</p>
       </div>
+    </Section>
+
+    <Section title="Entrepreneurship textbooks" id="textbooks" note="Three free online textbooks for Pokhara University entrepreneurship courses.">
+      <Textbooks />
     </Section>
 
     {groups.map((g, i) => (

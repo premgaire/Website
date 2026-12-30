@@ -89,9 +89,11 @@
 - id: gaire-2014-bba-thesis
   type: thesis
   title: "Cow Milk Production: A Case Study of Tintare Krishi Bikash P. Ltd."
+  titleApa: "Cow milk production: A case study of Tintare Krishi Bikash P. Ltd."
   authors: "Gaire, P. N."
   year: 2014
   venue: "BBA research thesis, Boston International College (Pokhara University)"
-  # TODO: paste abstract (none in the repo; the Academia.edu copy needs a login). Add it as "abstract:" and
-  # keywords as "keywords:" when available. Theses get no ScholarlyArticle JSON-LD (they are not articles).
+  # Abstract supplied by Prem (30 Dec 2026); language, punctuation and spelling corrected at his request, facts unchanged.
+  # Theses get no ScholarlyArticle JSON-LD (they are not articles).
+  abstract: "Livestock production is an important agricultural sub-sector in Nepal, accounting for approximately 29 percent of agricultural GDP and about 11.5 percent of total GDP (Goletti, Gruhn & Bhatta, 2001). The commercialisation of livestock, especially dairy farming, is therefore crucial to the country's economic development. Raising cows falls under the branch of agriculture known as animal husbandry. Cow farming is not a new practice: traditionally, cows were reared at home on a small scale, mainly to produce milk for the family's own needs. Goletti et al. (2001) showed that in the latter half of the 1990s, 819,000 cows were reared domestically in Nepal, producing about 298,000 tons of milk a year, or 30 percent of the country's total milk production at the time. From a global perspective, commercial cow farming is an established business. Many large, privately owned farms rear cows and produce milk to meet the needs of town dwellers, especially in developed countries. The situation in Nepal is rather different, as the Nepalese economy is still largely a subsistence economy (World Bank). Commercial farming is therefore a new concept in Nepal. However, the situation is changing fast, with large dairy farms such as Chitawon Milk (P) Ltd. and Kalinchowk Cow Farm (P) Ltd. starting their own production. The Nepalese dairy industry finally seems to have sensed the huge demand for dairy products in Nepal. Moreover, small and medium-scale cow farms in Chitwan have increased rapidly in the past few years. It is therefore fair to say that commercial dairy farming is an emerging agricultural business in Chitwan."
   url: "https://www.academia.edu/15071097/Cow_Milk_Production_A_Case_Study_of_Tintare_Krish_Bikash_P_Ltd"

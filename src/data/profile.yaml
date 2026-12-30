@@ -69,6 +69,26 @@ learningSites:
     audience: "Pokhara University BHM students (MGT 312)"
     text: "My textbook Fundamentals of Entrepreneurship: A Hospitality and Tourism Perspective, free online chapter by chapter, with Nepal hospitality cases, quizzes and past papers."
 
+# The three entrepreneurship textbooks (Teaching page and /resources/).
+# Link only to each book's top page, never to single chapters.
+# URLs checked against the live BizLab and BHM sitemaps on 30 Dec 2026.
+textbooks:
+  - title: "MBA Entrepreneurship"
+    university: "Pokhara University"
+    site: "BizLab"
+    url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-mba/"
+    text: "A build-sell-pitch course: teams move from opportunity to a live MVP sale and a jury pitch, with founders, investors and policy makers in the room."
+  - title: "BBA Entrepreneurship"
+    university: "Pokhara University"
+    site: "BizLab"
+    url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-bba/"
+    text: "Entrepreneurship as a method: start with a Nepali problem, test ideas cheaply, build a Lean Canvas and pitch it."
+  - title: "BHM Entrepreneurship (MGT 312)"
+    university: "Pokhara University"
+    site: "bhm.premgaire.com.np"
+    url: "https://bhm.premgaire.com.np/"
+    text: "Fundamentals of Entrepreneurship: A Hospitality and Tourism Perspective, free online with Nepal hospitality cases, quizzes and past papers."
+
 links:
   linkedin: "https://www.linkedin.com/in/premgaire/"
   scholar: "https://scholar.google.com/citations?user=7hlEDGgAAAAJ&hl=en"

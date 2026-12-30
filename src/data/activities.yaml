@@ -1,10 +1,20 @@
 # ─────────────────────────────────────────────────────────────
 #  WORKSHOPS, TALKS, TRAINING AND EVENTS  (Teaching & Academic page)
 #  Newest first. "link" is optional — delete the line if there is none.
+#  Optional: "note" (one line of detail under the entry), "titleNe" (Nepali title).
 #  Courses taught are listed at the bottom.
 # ─────────────────────────────────────────────────────────────
 
 workshops:
+  - date: "2026-12-19"
+    title: "Business Roadmap, Key Performance Indicators, Milestones and Timelines"
+    host: "Agriculture and Forestry University, Bharatpur — Business Incubation Bootcamp III (third cohort), DoREX and AFU Business Incubation Center"
+    note: "Day 2 session of the bootcamp held 18–21 December 2026 at the IT Hall, AFU Central Building, Bharatpur-16, Chitwan."
+  - date: "2026-06-21"
+    title: "Entrepreneurship and Financial Literacy Workshop for SMEs"
+    titleNe: "साना तथा मझौला उद्यम (SMEs) का लागि उद्यमशीलता तथा वित्तीय साक्षरता कार्यशाला"
+    host: "SOS Children's Villages Nepal — Income Generating Activities (IGA) Program, SOS Balgram, Bharatpur"
+    note: "Topics: the status and economic contribution of SMEs (Chitwan's tourism and agriculture); using knowledge and intellectual property; financial literacy and practical economics (comparing interest rates, rent versus own capital, money as trust, daily bookkeeping); occupational health and safety as an investment; digital banking (QR, mobile banking, eSewa); and marketing and innovation examples from Nepal."
   - date: "2025-05-17"
     title: "Career Vision for Employment and Entrepreneurship"
     host: "SOS Children's Village, Bharatpur"
@@ -29,6 +39,10 @@ workshops:
     link: "https://www.facebook.com/gurukulchitwan/posts/pfbid0iQEk6iG3e1ub7zNxQztnAdJ8PgkJCjQFp3G7x7GPe5667v5mEUB7qKXvS9gkAHpNl"
 
 talks:
+  - date: "2026-11-27"
+    dateLabel: "Nov 27–28, 2026"
+    title: "Policy Mimicry without Capability? Benchmarking Nepal's Entrepreneurship Promotion against the Global Evidence Base (concept paper)"
+    event: "2nd BIC International Conference (BICIC-ASDAIIGC-2026): Advancing Sustainable Development through Artificial Intelligence, Innovation, and Global Collaboration, Boston International College, Bharatpur"
   - date: "2025-11-28"
     dateLabel: "Nov 28–29, 2025"
     title: "Determinants and Challenges of ICT Integration into the Classrooms of Business Schools in Chitwan: Teachers' Perspectives (work in progress)"
@@ -40,6 +54,11 @@ talks:
 
 # area: teaching, research or entrepreneurship (groups the list on the Teaching page)
 training:
+  - date: "2026-09-19"
+    dateLabel: "Sep 2026"
+    title: "International Faculty Development Programme on Ethical AI-Augmented Research Writing"
+    organiser: "School of Business, MIT-WPU (trainer: Dr. Archana Singh)"
+    area: research
   - date: "2026-06-05"
     dateLabel: "Jun 2026"
     title: "Pedagogical Innovations in Management Studies (3 days)"
@@ -67,8 +86,9 @@ training:
     area: research
   - date: "2024-09-13"
     dateLabel: "Sep 2024"
-    title: "Business Simulation (1 day)"
-    organiser: "Chitwan Association of Industries – Young Entrepreneurs Forum"
+    title: "One-Day Workshop on Business Simulation (MonsoonSIM)"
+    organiser: "Young Entrepreneur's Forum (YEF) Chitwan, Chitwan Mid Town (CMT) Hotel, Bharatpur"
+    note: "Building business strategy and management abilities through the MonsoonSIM business simulation."
     area: teaching
   - date: "2024-05-31"
     dateLabel: "May–Jun 2024"

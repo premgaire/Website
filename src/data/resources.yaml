@@ -5,6 +5,7 @@
 #  and bhm.premgaire.com.np/sitemap-0.xml) on 30 Dec 2026.
 #  Before adding a link, open it to make sure the page exists.
 #  Do not link BizLab course pages marked "skeleton" (they are noindex).
+#  Textbooks are listed once, as whole books (profile.yaml → textbooks), never by chapter.
 #  Links to this site's own pages start with "/" and open in the same tab.
 # ─────────────────────────────────────────────────────────────
 
@@ -57,27 +58,6 @@ groups:
         url: "https://biz.premgaire.com.np/cases/nepal-transport-strike-chitwan-dairy/"
         text: "A Chitwan dairy and the political environment of business."
 
-  - id: bizlab-textbooks
-    title: "Entrepreneurship textbooks (BBA and MBA)"
-    site: "BizLab"
-    note: "Free online course textbooks for Pokhara University entrepreneurship courses."
-    links:
-      - title: "BBA Entrepreneurship and Innovation (MGT 115)"
-        url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-bba/"
-        text: "Start with a Nepali problem, test ideas cheaply and build a Lean Canvas."
-      - title: "MBA Entrepreneurship and Innovation"
-        url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-mba/"
-        text: "A build-sell-pitch course: from opportunity to a live MVP sale and a jury pitch."
-      - title: "Opportunity recognition"
-        url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-bba/opportunity-recognition/"
-        text: "Why building something nobody needs is the first reason startups fail."
-      - title: "Peter Drucker's seven sources of innovation"
-        url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-bba/seven-sources-of-innovation/"
-        text: "Each source explained with Nepali examples."
-      - title: "The Business Model Canvas"
-        url: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-bba/business-model-canvas/"
-        text: "How an organisation creates, delivers and captures value."
-
   - id: bizlab-tools
     title: "Tools and simulations"
     site: "BizLab"
@@ -98,27 +78,6 @@ groups:
       - title: "PitchReady"
         url: "https://biz.premgaire.com.np/toolkit/pitchready/"
         text: "Investor-style feedback on a startup pitch."
-
-  - id: bhm-textbook
-    title: "BHM entrepreneurship textbook (MGT 312)"
-    site: "BHM"
-    note: "Fundamentals of Entrepreneurship: A Hospitality and Tourism Perspective, free online chapter by chapter."
-    links:
-      - title: "Chapter 1: Entrepreneurship and social entrepreneurship"
-        url: "https://bhm.premgaire.com.np/chapter-1/"
-        text: "The place to start reading."
-      - title: "Opportunity recognition"
-        url: "https://bhm.premgaire.com.np/chapter-4/opportunity-recognition/"
-        text: "Meaning, process and hospitality examples."
-      - title: "International business strategies"
-        url: "https://bhm.premgaire.com.np/chapter-5/international-business-strategies/"
-        text: "The four types compared, with hotel examples."
-      - title: "Business registration in Nepal"
-        url: "https://bhm.premgaire.com.np/chapter-6/business-registration-process-in-nepal/"
-        text: "Online registration with the Office of the Company Registrar, franchising and licences."
-      - title: "The Business Model Canvas for hospitality"
-        url: "https://bhm.premgaire.com.np/chapter-7/business-model-canvas/"
-        text: "Preparing a business plan with the nine blocks."
 
   - id: bhm-practice
     title: "BHM cases, past papers and practice"

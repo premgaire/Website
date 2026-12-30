@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
+import Textbooks from '../components/Textbooks.astro';
 import { render } from 'astro:content';
 import activities from '../data/activities.yaml';
 import profile from '../data/profile.yaml';
@@ -49,6 +50,10 @@ const trainingGroups = Object.entries(areaTitles)
       <ul class="inline-list">{activities.courses.map((c: string) => <li>{c}</li>)}</ul>
     </Section>
 
+    <Section title="Entrepreneurship textbooks" id="textbooks" note="Three free online textbooks I write for Pokhara University courses.">
+      <Textbooks />
+    </Section>
+
     <Section title="Free learning sites" id="learning-sites" note="Course material for my students, open to everyone.">
       <ul class="site-cards">
         {profile.learningSites.map((site: any) => (
@@ -71,7 +76,7 @@ const trainingGroups = Object.entries(areaTitles)
       <p class="section-lead">Outside my own classrooms I run workshops for colleges, NGOs, incubation programmes and small-business groups in Chitwan and beyond. Each one is hands-on and ends with a plan, a tool or a decision participants can use the next day, whether that is a business roadmap with milestones, a first business idea or a clearer view of their own finances.</p>
       <ul class="dated">
         {activities.workshops.map((w: any) => (
-          <li><span class="when">{label(w)}</span><span class="what">{w.link ? <a href={w.link} target="_blank" rel="noopener">{w.title}</a> : w.title}<span class="where">{w.host}</span></span></li>
+          <li><span class="when">{label(w)}</span><span class="what">{w.link ? <a href={w.link} target="_blank" rel="noopener">{w.title}</a> : w.title}{w.titleNe && <span class="detail" lang="ne">{w.titleNe}</span>}<span class="where">{w.host}</span>{w.note && <span class="detail">{w.note}</span>}</span></li>
         ))}
       </ul>
     </Section>
@@ -80,7 +85,7 @@ const trainingGroups = Object.entries(areaTitles)
       <p class="section-lead">I present research and speak on panels about entrepreneurship education, startups and industry–academia partnership, mostly in Nepal.</p>
       <ul class="dated">
         {activities.talks.map((t: any) => (
-          <li><span class="when">{label(t)}</span><span class="what">{t.link ? <a href={t.link} target="_blank" rel="noopener">{t.title}</a> : t.title}<span class="where">{t.event}</span></span></li>
+          <li><span class="when">{label(t)}</span><span class="what">{t.link ? <a href={t.link} target="_blank" rel="noopener">{t.title}</a> : t.title}<span class="where">{t.event}</span>{t.note && <span class="detail">{t.note}</span>}</span></li>
         ))}
       </ul>
     </Section>
@@ -93,7 +98,7 @@ const trainingGroups = Object.entries(areaTitles)
             <h3>{g.title}</h3>
             <ul class="dated compact">
               {g.items.map((t: any) => (
-                <li><span class="when">{label(t)}</span><span class="what">{t.title}<span class="where">{t.organiser}</span></span></li>
+                <li><span class="when">{label(t)}</span><span class="what">{t.title}<span class="where">{t.organiser}</span>{t.note && <span class="detail">{t.note}</span>}</span></li>
               ))}
             </ul>
           </div>
