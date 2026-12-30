@@ -1,8 +1,15 @@
 ---
 import profile from '../data/profile.yaml';
 import nav from '../data/navigation.yaml';
+
+interface NavLink { label: string; href: string; external?: boolean }
+interface NavItem extends NavLink { children?: NavLink[] }
+
 const path = Astro.url.pathname;
 const isCurrent = (href: string) => path === href || (href !== '/' && path.startsWith(href));
+// A dropdown is "current" when the page is its parent page or one of its own pages.
+const inSection = (item: NavItem) => isCurrent(item.href) || (item.children ?? []).some((c) => !c.external && isCurrent(c.href));
+const items = nav as NavItem[];
 ---
 <header class="site-header">
   <nav class="wrap nav" aria-label="Main">
@@ -11,26 +18,75 @@ const isCurrent = (href: string) => path === href || (href !== '/' && path.start
       <span>Menu</span>
     </button>
     <ul class="nav-list" id="nav-list">
-      {nav.map((item: { label: string; href: string }) => (
-        <li><a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a></li>
-      ))}
+      {items.map((item) =>
+        item.children ? (
+          <li class="has-sub">
+            <details class="nav-sub" data-nav-sub>
+              <summary class:list={{ 'is-current': inSection(item) }}>{item.label}<span class="nav-caret" aria-hidden="true"></span></summary>
+              <ul class="sub-list">
+                {item.children.map((c) => (
+                  <li>
+                    {c.external ? (
+                      <a href={c.href} target="_blank" rel="noopener">{c.label}<span class="nav-ext" aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                    ) : (
+                      <a href={c.href} aria-current={path === c.href ? 'page' : undefined}>{c.label}</a>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </li>
+        ) : (
+          <li><a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a></li>
+        ),
+      )}
     </ul>
   </nav>
 </header>
 <script>
   const button = document.querySelector<HTMLButtonElement>('.menu-button');
   const list = document.getElementById('nav-list');
+  const subs = Array.from(document.querySelectorAll<HTMLDetailsElement>('[data-nav-sub]'));
+  // Desktop with a mouse: dropdowns also open on hover. Phones and tablets: tap to open (accordion).
+  const hoverMenu = window.matchMedia('(hover: hover) and (min-width: 961px)');
+
+  const closeSubs = (except?: HTMLDetailsElement) => subs.forEach((d) => { if (d !== except) d.open = false; });
+
+  subs.forEach((d) => {
+    const summary = d.querySelector('summary')!;
+    d.addEventListener('toggle', () => { if (d.open) closeSubs(d); });
+    d.addEventListener('mouseenter', () => { if (hoverMenu.matches && !d.open) { d.dataset.hover = '1'; d.open = true; } });
+    d.addEventListener('mouseleave', () => { if (hoverMenu.matches) { delete d.dataset.hover; d.open = false; } });
+    // A click right after hover-opening keeps the menu open instead of closing it again.
+    summary.addEventListener('click', (e) => { if (d.dataset.hover) { e.preventDefault(); delete d.dataset.hover; } });
+  });
+
+  // Click or tap outside the menu closes any open dropdown.
+  document.addEventListener('click', (e) => {
+    if (!(e.target as Element).closest('[data-nav-sub]')) closeSubs();
+  });
+
   if (button && list) {
     button.addEventListener('click', () => {
       const open = list.classList.toggle('is-open');
       button.setAttribute('aria-expanded', String(open));
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && list.classList.contains('is-open')) {
-        list.classList.remove('is-open');
-        button.setAttribute('aria-expanded', 'false');
-        button.focus();
-      }
+      if (!open) closeSubs();
     });
   }
+
+  // Escape closes the open dropdown first (returning focus to it), then the phone menu.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const openSub = subs.find((d) => d.open);
+    if (openSub) {
+      openSub.open = false;
+      openSub.querySelector('summary')?.focus();
+      return;
+    }
+    if (button && list && list.classList.contains('is-open')) {
+      list.classList.remove('is-open');
+      button.setAttribute('aria-expanded', 'false');
+      button.focus();
+    }
+  });
 </script>

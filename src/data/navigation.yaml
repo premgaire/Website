@@ -1,5 +1,9 @@
 # The main menu. Order here = order on the site.
-# "href" must start and end with "/".
+# Site pages: "href" must start and end with "/".
+# An item with "children" becomes a dropdown (a click-to-open accordion on phones).
+# Put the parent page first in its own dropdown so it stays reachable.
+# "external: true" marks a link to another site: it opens in a new tab and shows ↗.
+# External URLs below were checked against the live sitemaps on 30 Dec 2026.
 - label: "Services"
   href: "/services/"
 - label: "About"
@@ -8,13 +12,28 @@
   href: "/entrepreneurship/"
 - label: "Teaching"
   href: "/teaching/"
-- label: "Free resources"
-  href: "/resources/"
+  children:
+    - label: "Teaching overview"
+      href: "/teaching/"
+    - label: "Free resources"
+      href: "/resources/"
+    - label: "BHM Entrepreneurship"
+      href: "https://bhm.premgaire.com.np/"
+      external: true
+    - label: "MBA Entrepreneurship"
+      href: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-mba/"
+      external: true
+    - label: "BBA Entrepreneurship"
+      href: "https://biz.premgaire.com.np/academics/courses/entrepreneurship-innovation-bba/"
+      external: true
 - label: "Research"
   href: "/research/"
-- label: "Publications"
-  href: "/publications/"
-- label: "Insights"
-  href: "/insights/"
+  children:
+    - label: "Research overview"
+      href: "/research/"
+    - label: "Publications"
+      href: "/publications/"
+    - label: "Insights"
+      href: "/insights/"
 - label: "Contact"
   href: "/contact/"

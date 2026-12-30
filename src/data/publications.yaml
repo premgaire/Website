@@ -50,13 +50,18 @@
   title: "MBA Graduates' Perceptions of MVP-Based Physical Startup Simulation in Entrepreneurship Education: Evidence from Nepal"
   titleApa: "MBA graduates' perceptions of MVP-based physical startup simulation in entrepreneurship education: Evidence from Nepal"
   authors: "Gaire, P. N., Dawadi, M. P., Chapagai, R. R., & Dhungana, B. R."
+  authorNames: ["Prem Nath Gaire", "Min Prasad Dawadi", "Rishi Ram Chapagai", "Bharat Ram Dhungana"]
   year: 2026
+  date: "2026-07-01"
   venue: "The Lumbini Journal of Business and Economics"
   volume: "14"
   issue: "1"
   pages: "21–39"
   doi: "10.3126/ljbe.v14i1.92490"
   summary: "Studies how MBA graduates experienced a classroom startup simulation in which they built and pitched a minimum viable product (MVP)."
+  # Abstract and keywords copied exactly from the article (Crossref record and NepJOL page, checked 30 Dec 2026).
+  keywords: ["Entrepreneurship education", "Experiential learning", "Lean startup", "Minimum viable product (MVP)", "Simulation"]
+  abstract: "Purpose: While contemporary practices in entrepreneurship pedagogy have departed from traditional methods towards learner-centered approaches such as simulation, we discovered that physical startup simulation has got limited attention in scholarly literature, prompting us to conduct an empirical study to explore it further. Methods: This phenomenological study employed qualitative design to explore the perceptions about ‘physical startup simulation’ from 11 MBA students, selected using a purposive sampling technique, representing four different academic institutions of Bagmati Province in Nepal. The qualitative data was collected using unstructured interviews that was later transcribed and translated into English to conduct thematic analysis. Results: The empirical findings generated four major themes: pedagogical innovation, startup management skills, startup risk management, and feedback-based learning and motivation. These themes align with Kolb's experiential learning theory and Ries’s lean startup theory. Based on these themes, we propose a novel physical startup simulation model that holds practical relevance for entrepreneurship educators in developing entrepreneurial competencies among students. Conclusion: We contrast our simulation model with software-based digital simulation and argue that our model presents a more effective, logistically simpler, and economical (even by the standards of the least developed countries) pedagogical tool relevant to entrepreneurship education and pedagogy."
   featured: true
   related:
     - label: "Try an online startup simulation: SimLab on BizLab"
@@ -67,13 +72,18 @@
   title: "Evolution and Distribution of Business Incubators: A Literature Review"
   titleApa: "Evolution and distribution of business incubators: A literature review"
   authors: "Gaire, P. N., & Tiwari, U."
+  authorNames: ["Prem Nath Gaire", "Ujjal Tiwari"]
   year: 2025
+  date: "2025-09-15"
   venue: "BIC Journal of Management"
   volume: "2"
   issue: "1"
   pages: "120–134"
   doi: "10.3126/bicjom.v2i1.84331"
   summary: "A literature review of how business incubators have evolved and how they are distributed."
+  # Abstract and keywords copied exactly from the article (Crossref record and NepJOL page, checked 30 Dec 2026).
+  keywords: ["Innovation", "Business incubators", "Entrepreneurship", "Entrepreneurship ecosystem"]
+  abstract: "This review paper explores the ways business incubators evolved historically and their current geographic distribution in the global landscape. The study aims to understand the big picture of the incubation industry to facilitate informed decision-making by different stakeholders such as founders, universities, governments, and incubation leaders. Drawing on the available information from all continents, this paper highlights the growing prevalence of incubators in all the continents. This study used academic journals, government and industry reports, and other credible sources to understand incubators' evolution and global expansion, geographic distribution, development of newer phenomena such as virtual and focused incubators, and comparison between developed and developing economies’ perspectives. The findings from extant literature suggest that the incubators that originated in the 1950s have proliferated to more than 10,000 institutions globally, with higher concentrations in North America, Europe, and Asia. The findings also uncover several potential gaps for conducting further research in this field."
   featured: true
 
 - id: gaire-2014-bba-thesis
@@ -82,4 +92,6 @@
   authors: "Gaire, P. N."
   year: 2014
   venue: "BBA research thesis, Boston International College (Pokhara University)"
+  # TODO: paste abstract (none in the repo; the Academia.edu copy needs a login). Add it as "abstract:" and
+  # keywords as "keywords:" when available. Theses get no ScholarlyArticle JSON-LD (they are not articles).
   url: "https://www.academia.edu/15071097/Cow_Milk_Production_A_Case_Study_of_Tintare_Krish_Bikash_P_Ltd"

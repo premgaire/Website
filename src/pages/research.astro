@@ -24,7 +24,7 @@ const jsonLd = (await Promise.all(completed.filter((p) => p.data.publication).ma
       <p>How entrepreneurship can be taught well, and how startup ecosystems grow in Nepal.</p>
     </header>
 
-    <Section title="Interests" id="interests">
+    <Section title="Interests" id="interests" note="Five areas that connect my teaching, incubation work and research.">
       <ul class="inline-list">{profile.researchInterests.map((i: string) => <li>{i}</li>)}</ul>
     </Section>
 
@@ -32,12 +32,12 @@ const jsonLd = (await Promise.all(completed.filter((p) => p.data.publication).ma
       <div class="prose"><Content /></div>
     </Section>
 
-    <Section title="Ongoing projects" id="ongoing">
+    <Section title="Ongoing projects" id="ongoing" note="Funded and in-preparation work.">
       <ul class="entries">{ongoing.map((p) => <Project project={p} />)}</ul>
     </Section>
 
     {completed.length > 0 && (
-      <Section title="Completed projects and publications" id="completed">
+      <Section title="Completed projects and publications" id="completed" note="Open each entry for its abstract, keywords and citation.">
         <ul class="entries">{completed.map((p) => <Project project={p} />)}</ul>
       </Section>
     )}

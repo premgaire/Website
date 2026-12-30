@@ -206,6 +206,22 @@ main { display: block; padding-bottom: 3rem; }
 .nav-list a { display: block; padding: 0.45rem 0.6rem; font-size: 0.93rem; color: var(--ink-soft); text-decoration: none; border-radius: 3px; }
 .nav-list a:hover { color: var(--accent); }
 .nav-list a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); border-radius: 0; }
+/* Dropdowns (Teaching, Research): <details> so they work without JavaScript. */
+.nav-sub { position: relative; }
+.nav-sub > summary { display: flex; align-items: center; gap: 0.3rem; padding: 0.45rem 0.6rem; font-size: 0.93rem; color: var(--ink-soft); cursor: pointer; list-style: none; border-radius: 3px; white-space: nowrap; user-select: none; }
+.nav-sub > summary::-webkit-details-marker { display: none; }
+.nav-sub > summary:hover, .nav-sub[open] > summary { color: var(--accent); }
+.nav-sub > summary.is-current { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); border-radius: 0; }
+.nav-sub > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.nav-caret { width: 0.42rem; height: 0.42rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-0.12rem) rotate(45deg); transition: transform .15s ease; }
+.nav-sub[open] .nav-caret { transform: translateY(0.08rem) rotate(-135deg); }
+/* Right-aligned so the panel never runs past the right edge of the screen. */
+.sub-list { position: absolute; top: calc(100% + 0.35rem); right: 0; z-index: 50; min-width: 15rem; max-width: min(20rem, calc(100vw - 2rem)); list-style: none; margin: 0; padding: 0.4rem; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; box-shadow: 0 12px 24px rgba(0,0,0,.08); }
+.sub-list li { margin: 0; }
+.sub-list a { padding: 0.55rem 0.7rem; white-space: nowrap; }
+.sub-list a:hover { background: var(--blush); }
+.sub-list a[aria-current="page"] { box-shadow: none; color: var(--accent); }
+.nav-ext { color: var(--muted); }
 .menu-button { display: none; min-height: 2.75rem; background: none; border: 1px solid var(--rule); color: var(--ink); font: inherit; font-size: 0.92rem; padding: 0.45rem 0.95rem; border-radius: 4px; cursor: pointer; }
 .menu-button:hover { border-color: var(--accent); color: var(--accent); }
 
@@ -217,6 +233,13 @@ main { display: block; padding-bottom: 3rem; }
   .nav-list a { padding: 0.8rem 0; font-size: 1.02rem; border-bottom: 1px solid var(--rule); }
   .nav-list li:last-child a { border-bottom: 0; }
   .nav-list a[aria-current="page"] { box-shadow: none; color: var(--accent); }
+  /* Phones: dropdowns become an accordion inside the menu. */
+  .nav-sub > summary { justify-content: space-between; padding: 0.8rem 0; font-size: 1.02rem; border-bottom: 1px solid var(--rule); white-space: normal; }
+  .nav-sub > summary.is-current { box-shadow: none; color: var(--accent); }
+  .sub-list { position: static; min-width: 0; max-width: none; padding: 0 0 0 1rem; border: 0; border-radius: 0; box-shadow: none; background: none; }
+  .sub-list a { white-space: normal; }
+  .sub-list a:hover { background: none; }
+  .nav-list li:last-child .sub-list a, .nav-list .sub-list li:last-child a { border-bottom: 1px solid var(--rule); }
 }
 
 /* ---------- Footer ---------- */
@@ -345,3 +368,16 @@ main { display: block; padding-bottom: 3rem; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1rem; }
 .btn-row .btn { margin: 0; }
 .figures.compact { margin-top: 1.75rem; max-width: 30rem; }
+
+/* ---------- Card grids (Teaching principles and approaches, training groups) ---------- */
+.section-lead { color: var(--ink-soft); max-width: var(--measure); margin: 0 0 1.25rem; }
+.card-grid { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.card-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card-grid > .card { margin: 0; padding: 1.1rem 1.25rem; border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; background: var(--paper); }
+.card-grid .card h3 { font-size: 1.08rem; margin: 0 0 0.45rem; }
+.card-grid .card p { color: var(--ink-soft); font-size: 0.97rem; margin: 0; }
+.dated.compact li { grid-template-columns: 5.5rem 1fr; gap: 0.75rem; padding: 0.6rem 0; }
+.dated.compact li:last-child { border-bottom: 0; }
+@media (max-width: 1060px) { .card-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .card-grid, .card-grid.cols-3 { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .dated.compact li { grid-template-columns: 1fr; gap: 0.1rem; } }

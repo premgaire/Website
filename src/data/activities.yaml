@@ -38,51 +38,63 @@ talks:
     event: "Innovative Entrepreneurs Development Conference 2022/23, Federation of Nepal Cottage and Small Industries (FNCSI), Hetauda"
     link: "https://www.facebook.com/BostonInternationalCollege/posts/pfbid0c1MsXgpWjjUMujfDS6okB6KSL8wQ8xxS6zUf8JJqXjeq2mn3pHtR8BLmCskJQKPpl"
 
+# area: teaching, research or entrepreneurship (groups the list on the Teaching page)
 training:
   - date: "2026-06-05"
     dateLabel: "Jun 2026"
     title: "Pedagogical Innovations in Management Studies (3 days)"
     organiser: "Boston International College"
+    area: teaching
   - date: "2026-01-10"
     dateLabel: "Jan 2026"
     title: "Hands-on Workshop on Qualitative Analysis (6 days)"
     organiser: "Quest International College"
+    area: research
   - date: "2025-12-15"
     dateLabel: "Dec 2025"
     title: "Developing Research Papers Through Bibliometric and Systematic Review (5 days)"
     organiser: "Quest International College"
+    area: research
   - date: "2025-05-23"
     dateLabel: "May 2025"
     title: "Polish & Publish: The Article Refinement Session (1 day)"
     organiser: "Boston International College"
+    area: research
   - date: "2025-03-10"
     dateLabel: "Mar 2025"
     title: "Crafting Research Articles for a Peer-Reviewed Journal (3 days)"
     organiser: "Boston International College"
+    area: research
   - date: "2024-09-13"
     dateLabel: "Sep 2024"
     title: "Business Simulation (1 day)"
     organiser: "Chitwan Association of Industries – Young Entrepreneurs Forum"
+    area: teaching
   - date: "2024-05-31"
     dateLabel: "May–Jun 2024"
     title: "Case Method of Teaching (3 days)"
     organiser: "Boston International College"
+    area: teaching
   - date: "2024-05-20"
     dateLabel: "May 2024"
     title: "Summer School on Professional Case Writing (5 days)"
     organiser: "Dr. D. Y. Patil B-School, Pune, India"
+    area: teaching
   - date: "2023-02-14"
     dateLabel: "Feb 2023"
     title: "Winter School on Business Analytics for Strategic Decision Making (5 days)"
     organiser: "Dr. D. Y. Patil B-School, Pune, India"
+    area: research
   - date: "2022-12-16"
     dateLabel: "Dec 2022"
     title: "Global Entrepreneurship Bootcamp (4 days)"
     organiser: "Bangkok, Thailand"
+    area: entrepreneurship
   - date: "2022-08-16"
     dateLabel: "Aug 2022"
     title: "Training of Trainers: Incubating the Incubators (3 days)"
     organiser: "Skill Lab, Lalitpur"
+    area: entrepreneurship
 
 courses:
   - "Entrepreneurship and Innovation (BBA, MBA)"

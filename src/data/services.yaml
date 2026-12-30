@@ -16,7 +16,7 @@ services:
   - id: startup-mentoring
     title: "Startup Mentoring"
     short: "One-to-one guidance for founders and student entrepreneurs, from first idea to funding-ready venture."
-    description: "Starting a business can feel lonely. I offer honest, practical guidance from someone who has led five incubation cohorts and helped more than 30 student teams take ideas to prototypes and pitches."
+    description: "Starting a business can feel lonely. I offer honest, practical guidance from someone who has led five incubation cohorts and helped more than 30 student teams take ideas to prototypes and pitches. We start from your customer and your numbers, not from a template, and every session ends with one clear next step. I will also tell you when the evidence says to change direction, because a test that fails early and cheaply is a good result."
     forWho:
       - "Early-stage founders and student entrepreneurs"
       - "Graduates deciding between a job and their own venture"
@@ -34,7 +34,7 @@ services:
   - id: business-consulting
     title: "Business Consulting"
     short: "Practical support for small businesses and new ventures: planning, roadmaps, financial literacy and growth decisions."
-    description: "I help owners and founders step back from day-to-day work and make clear, practical decisions about where the business is going and how to get there."
+    description: "I help owners and founders step back from day-to-day work and make clear, practical decisions about where the business is going and how to get there. I usually start with three questions: what customers actually pay for, what the business really costs to run, and what to test next. I combine that with what I know of the local business environment, from lending rules to supply disruptions, so that plans stay realistic for a business in Nepal."
     forWho:
       - "Small businesses and SMEs"
       - "New and early-stage ventures"
@@ -51,7 +51,7 @@ services:
   - id: incubation-advisory
     title: "Incubation and Program Advisory"
     short: "For colleges, NGOs and associations: designing incubation programs, grant proposals and industry–academia links."
-    description: "I help institutions design and run entrepreneurship programs that work, drawing on five years of running a college business incubator, from planning and training to seed-fund disbursement and reporting."
+    description: "I help institutions design and run entrepreneurship programs that work, drawing on five years of running a college business incubator, from planning and training to seed-fund disbursement and reporting. I know both sides of the table: writing the proposal and reporting to the funder, and selecting, training and mentoring the teams. Programs work best with clear selection criteria, funding tied to milestones and honest reporting, and I help you build those in from the start."
     forWho:
       - "Colleges and universities"
       - "NGOs and development programs"
@@ -69,7 +69,7 @@ services:
   - id: training-workshops
     title: "Training and Workshops"
     short: "Interactive sessions that move participants from ideas to action, in English or Nepali."
-    description: "My workshops are hands-on. Participants leave with a plan, a tool or a decision, not just notes. Each session is adapted to the group."
+    description: "My workshops are hands-on. Participants leave with a plan, a tool or a decision, not just notes. Each session is adapted to the group, and uses short, timed activities, Nepali examples and simple tools that participants can use the next morning."
     forWho:
       - "Students and colleges"
       - "SMEs and business associations"
@@ -94,7 +94,7 @@ services:
   - id: teaching-talks
     title: "Teaching, Guest Lectures and Talks"
     short: "Guest lectures, masterclasses, panels and faculty sessions on entrepreneurship and innovation."
-    description: "I design learning where people do business rather than just read about it, using workshops, real cases, projects and simulations."
+    description: "I design learning where people do business rather than just read about it, using workshops, real cases, projects and simulations. For students, that means building, selling and pitching a real product; for faculty, practical sessions on activity-based teaching, the case method and classroom simulations that can be used in the next class. Talks draw on my research on entrepreneurship education and startup ecosystems in Nepal."
     forWho:
       - "Universities and colleges"
       - "Conferences, forums and panels"

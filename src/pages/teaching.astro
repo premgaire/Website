@@ -10,6 +10,24 @@ import { formatDate } from '../lib/utils';
 const page = await getPage('teaching');
 const { Content } = await render(page!);
 const label = (a: any) => a.dateLabel ?? formatDate(a.date, 'short');
+
+const principles = [
+  { title: 'Learn by doing', text: 'Entrepreneurship is a practice. People learn it best by testing ideas with real customers, not just by reading about them. In my classes that means interviews, prototypes, live sales and pitches to outside juries.' },
+  { title: 'Keep it simple', text: 'Good tools are simple enough to use the next morning. Each canvas or template comes with one plain rule of use and a worked example, such as: mark the box you are least sure about, because that is your first test.' },
+  { title: 'Connect the classroom to the real world', text: "Students, industry and government grow faster together. Founders, investors and policy makers join my courses as speakers, mentors and judges through the college's Industry Connect program, and industry engagement counts towards students' marks in my MBA course." },
+];
+const approaches = [
+  { title: 'Workshop (activity-based) model', text: 'Sessions are built around short, timed activities, such as five ideas in three minutes, followed by discussion. Participants leave with something they made, not just notes.' },
+  { title: 'Case method', text: 'Students read a short case before class and arrive ready to make the decision it poses. Most of my cases are Nepali, and I write some of them myself after training in case writing and the case method in 2024.' },
+  { title: 'Projects', text: "Projects use live material: company annual reports, Nepal's monetary policy and periodic plans, or a city budget. In Operations Management, teams design the processes, quality plan and roster for a business of their own choosing." },
+  { title: 'Experiential learning', text: 'Students observe and interview customers and test their assumptions before they plan. Each test ends with an honest reflection on what worked, what did not and what surprised them.' },
+  { title: 'Role-play simulations', text: 'In Society and Politics, students run a mock parliament and Supreme Court and debate live national bills before an invited audience. In Business Environment, stakeholder groups argue policy questions from different sides.' },
+  { title: 'MVP-based startup simulation', text: 'Teams build a minimum viable product, sell it to students, staff and passers-by with price tags and QR payment, and then pitch to a jury. The simulation is the subject of my 2026 peer-reviewed study.' },
+];
+const areaTitles: Record<string, string> = { teaching: 'Teaching methods', research: 'Research methods', entrepreneurship: 'Entrepreneurship and incubation' };
+const trainingGroups = Object.entries(areaTitles)
+  .map(([area, title]) => ({ title, items: activities.training.filter((t: any) => t.area === area) }))
+  .filter((g) => g.items.length > 0);
 ---
 <BaseLayout title="Teaching and Academic Activities" description={`Teaching philosophy, courses, workshops and academic development of ${profile.name} at ${profile.affiliation}.`}>
   <div class="wrap">
@@ -21,9 +39,13 @@ const label = (a: any) => a.dateLabel ?? formatDate(a.date, 'short');
 
     <Section title="Teaching philosophy" id="philosophy">
       <div class="prose"><Content /></div>
+      <ul class="card-grid cols-3" aria-label="Three principles">
+        {principles.map((c) => <li class="card"><h3>{c.title}</h3><p>{c.text}</p></li>)}
+      </ul>
     </Section>
 
     <Section title="Courses taught" id="courses" note={`${profile.affiliation}, 2019–present`}>
+      <p class="section-lead">I teach across three Pokhara University programmes at Boston International College: BBA, BHM and MBA. The common thread is the founder's decision and the environment around it, from entrepreneurship and innovation to operations, the business environment, and society and politics. Course notes, cases and tools for several of these courses are free on BizLab and the BHM textbook site; see <a href="/resources/">Free resources</a>.</p>
       <ul class="inline-list">{activities.courses.map((c: string) => <li>{c}</li>)}</ul>
     </Section>
 
@@ -39,13 +61,14 @@ const label = (a: any) => a.dateLabel ?? formatDate(a.date, 'short');
       </ul>
     </Section>
 
-    <Section title="Pedagogical approaches" id="approaches">
-      <ul class="inline-list">
-        <li>Workshop (activity-based) model</li><li>Case method</li><li>Projects</li><li>Experiential learning</li><li>Role-play simulations</li><li>MVP-based startup simulation</li>
+    <Section title="Pedagogical approaches" id="approaches" note="Six methods I use, often in the same course.">
+      <ul class="card-grid">
+        {approaches.map((c) => <li class="card"><h3>{c.title}</h3><p>{c.text}</p></li>)}
       </ul>
     </Section>
 
     <Section title="Workshops delivered" id="workshops" note="For colleges, NGOs and incubation programs.">
+      <p class="section-lead">Outside my own classrooms I run workshops for colleges, NGOs, incubation programmes and small-business groups in Chitwan and beyond. Each one is hands-on and ends with a plan, a tool or a decision participants can use the next day, whether that is a business roadmap with milestones, a first business idea or a clearer view of their own finances.</p>
       <ul class="dated">
         {activities.workshops.map((w: any) => (
           <li><span class="when">{label(w)}</span><span class="what">{w.link ? <a href={w.link} target="_blank" rel="noopener">{w.title}</a> : w.title}<span class="where">{w.host}</span></span></li>
@@ -54,6 +77,7 @@ const label = (a: any) => a.dateLabel ?? formatDate(a.date, 'short');
     </Section>
 
     <Section title="Talks and conferences" id="talks">
+      <p class="section-lead">I present research and speak on panels about entrepreneurship education, startups and industry–academia partnership, mostly in Nepal.</p>
       <ul class="dated">
         {activities.talks.map((t: any) => (
           <li><span class="when">{label(t)}</span><span class="what">{t.link ? <a href={t.link} target="_blank" rel="noopener">{t.title}</a> : t.title}<span class="where">{t.event}</span></span></li>
@@ -62,11 +86,19 @@ const label = (a: any) => a.dateLabel ?? formatDate(a.date, 'short');
     </Section>
 
     <Section title="Academic development" id="development" note="Training in teaching methods and research.">
-      <ul class="dated">
-        {activities.training.map((t: any) => (
-          <li><span class="when">{label(t)}</span><span class="what">{t.title}<span class="where">{t.organiser}</span></span></li>
+      <p class="section-lead">I keep training in how to teach and how to research, and bring what I learn back into my courses. Case writing and the case method shaped how I build Nepali cases; qualitative-analysis and review-methods training shaped my research; incubator training shaped how I ran BIC Startups.</p>
+      <div class="card-grid">
+        {trainingGroups.map((g) => (
+          <div class="card">
+            <h3>{g.title}</h3>
+            <ul class="dated compact">
+              {g.items.map((t: any) => (
+                <li><span class="when">{label(t)}</span><span class="what">{t.title}<span class="where">{t.organiser}</span></span></li>
+              ))}
+            </ul>
+          </div>
         ))}
-      </ul>
+      </div>
     </Section>
   </div>
 </BaseLayout>
