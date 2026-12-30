@@ -5,9 +5,25 @@
 #  and bhm.premgaire.com.np/sitemap-0.xml) on 30 Dec 2026.
 #  Before adding a link, open it to make sure the page exists.
 #  Do not link BizLab course pages marked "skeleton" (they are noindex).
+#  Links to this site's own pages start with "/" and open in the same tab.
 # ─────────────────────────────────────────────────────────────
 
 groups:
+  - id: research-insights
+    title: "Research and insights"
+    site: "premgaire.com.np"
+    note: "Plain-English articles on my published research, with links to each full paper."
+    links:
+      - title: "When global shocks hit Chitwan, domestic policy made them worse"
+        url: "/insights/chitwan-business-environment-global-shocks/"
+        text: "What five Chitwan industrialists said about COVID-19, inflation and a sudden credit rule."
+      - title: "Selling an MVP on campus"
+        url: "/insights/mvp-physical-startup-simulation/"
+        text: "What a physical startup simulation teaches MBA students, and how to run one."
+      - title: "More than 10,000 incubators worldwide"
+        url: "/insights/business-incubators-lessons-for-nepal/"
+        text: "What the history of business incubation means for Nepal's college incubators."
+
   - id: nepali-cases
     title: "Nepali business cases"
     site: "BizLab"

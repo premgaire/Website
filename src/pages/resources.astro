@@ -18,7 +18,7 @@ const jsonLd = {
   mainEntity: {
     '@type': 'ItemList',
     numberOfItems: all.length,
-    itemListElement: all.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.title, url: l.url })),
+    itemListElement: all.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.title, url: new URL(l.url, Astro.site).href })),
   },
 };
 ---
@@ -63,7 +63,7 @@ const jsonLd = {
       <Section tint={i % 2 === 0} title={g.title} id={g.id} note={`${g.site}: ${g.note}`}>
         {g.links.map((l) => (
           <div class="entry">
-            <p class="entry-title"><a href={l.url} target="_blank" rel="noopener">{l.title}</a></p>
+            <p class="entry-title">{l.url.startsWith('/') ? <a href={l.url}>{l.title}</a> : <a href={l.url} target="_blank" rel="noopener">{l.title}</a>}</p>
             <p class="entry-meta">{l.text}</p>
           </div>
         ))}
