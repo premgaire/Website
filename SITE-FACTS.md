@@ -2,7 +2,7 @@
 
 The single source of truth for this website. Claude (in the claude.ai "Personal" project, WEB-01) and Claude Code both read this file. When a fact or decision changes, change it here first, then on the site.
 
-Last updated: 30 December 2026 (Chitwan business-environment paper published; confirmed by Prem in chat)
+Last updated: 30 December 2026 (Assistant Director role and temporary AdSense note added; confirmed by Prem in chat)
 
 ## Positioning
 
@@ -28,7 +28,9 @@ Last updated: 30 December 2026 (Chitwan business-environment paper published; co
 ## Roles and dates
 
 - Lecturer, Boston International College: Nov 2019 – present
-- Assistant Director, BIC Startups: Nov 2019 – Nov 2024 (the incubation cohorts and their numbers belong to this period)
+- Assistant Director, Academic Activities, Skills and Collaboration, Boston International College: Apr 2026 – present (Lecturer role continues)
+  - Source: BIC appointment letter, 1 April 2026. Never publish the letter, pay, benefits or staff names from it. Approved wording only: the one-line description "Leads academic enrichment, skills and career-readiness programs, short courses, and industry and institutional partnerships at BIC, alongside teaching." and the three bullets in `src/data/cv.yaml`; no extra claims or numbers.
+- Assistant Director, BIC Startups: Nov 2019 – Oct 2024 (the incubation cohorts and their numbers belong to this period)
 - Focal person, Industry Connect program: 2019 – present (ongoing, including collaboration agreements)
 - Entrepreneurship and ecosystem work overall: 2019 – present
 
@@ -98,9 +100,16 @@ Do not state a course count on the site.
 
 - Site uses Google Tag Manager (GTM-P59FWP2H) and Google Analytics 4. Working: Prem confirmed on 12 Dec 2026 that a visit to the live site shows in the GA4 Realtime report.
 - Advertising: Google AdSense, publisher ID ca-pub-2456507055874040 (decided by Prem 14 Dec 2026; replaces the earlier "no advertising on this site" decision). Script on every page of the live site (`adsenseClient` in `src/data/profile.yaml`); `public/ads.txt` contains `google.com, pub-2456507055874040, DIRECT, f08c47fec0942fa0`. Ads run in full until Google approves the site; after approval Prem will ask for ads to be disabled on this site. Privacy page has an "Advertising" section.
+  - Temporary, per Prem (30 Dec 2026): ads stay on premgaire.com.np only until AdSense approves the main domain, expected around late January 2027. Review then; the longer-term rule is that the services site is ad-free. Do not remove the AdSense code now.
 - Privacy page shows a "Last updated" date; update it whenever the notice changes.
 
 ## Change log
+
+- 2026-12-30 (later, Claude Code): PDF CV re-exported from the Google Doc "Prem Gaire - CV (Public)" (updated by Prem today) and placed at `public/documents/Prem-Gaire-CV.pdf`. It now shows the Assistant Director (Academic Activities, Skills and Collaboration) role, the published Chitwan paper (pp. 312–328) and BIC Startups ending Oct 2024, which closes the PDF items left open in the entries below. The Doc lists the same three bullets for the new role as the website; its first bullet reads "Plans and organizes…" (Prem's own wording in the Doc), the website keeps the approved "Plans…". Home-page profile sentence reworded so the new role is its own sentence.
+
+- 2026-12-30 (later, Claude Code): Correction from Prem: the Assistant Director, BIC Startups role ended on 15 Oct 2024, not Nov 2024. Period changed to "Nov 2019 – Oct 2024" in the roles list above and in `src/data/cv.yaml`. Year ranges such as "2019–2024" elsewhere on the site are unchanged, as Prem asked. Still open: the PDF CV still shows "Nov 2019 – Nov 2024" for this role; fix it in the Google Doc "Prem Gaire - CV (Public)" when re-exporting.
+
+- 2026-12-30 (later, Claude Code): New role added from Prem's confirmed fact (BIC appointment letter, 1 April 2026): Assistant Director, Academic Activities, Skills and Collaboration, Apr 2026 – present, with the Lecturer role continuing. Added as the first experience entry in `src/data/cv.yaml` (three approved bullets), in the first paragraph of the home-page profile (`profile.yaml` intro), and one sentence each in the About biography and the short bio. `jobTitle` stays "Lecturer" (it is a single string used in the page title, hero caption, footer and structured data). Temporary AdSense note recorded under Privacy. Still open: update the Google Doc "Prem Gaire - CV (Public)" with this role and the published Chitwan paper, then re-export the PDF; review AdSense on premgaire.com.np around late January 2027.
 
 - 2026-12-30 (Claude Code): Chitwan business-environment paper published (BIC Journal of Management 3(2), 312–328, DOI 10.3126/bicjom.v3i2.104313). Moved from "Under review" (ongoing) to completed and published on /research/; added to publications.yaml (featured on the home page) with abstract, keywords, APA 7th citation and ScholarlyArticle structured data; new "Peer-reviewed journal articles" section on the About (CV) page. Still open: the PDF CV (`public/documents/Prem-Gaire-CV.pdf`) still lists this paper under "Work in progress (under review)"; update the Google Doc "Prem Gaire - CV (Public)" and re-export the PDF.
 
